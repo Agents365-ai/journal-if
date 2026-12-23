@@ -6,19 +6,17 @@
 [![Latest Release](https://img.shields.io/github/v/release/Agents365-ai/journal-if?logo=github)](https://github.com/Agents365-ai/journal-if/releases/latest)
 [![Last Commit](https://img.shields.io/github/last-commit/Agents365-ai/journal-if?logo=github)](https://github.com/Agents365-ai/journal-if/commits/main)
 
-[![SkillsMP](https://img.shields.io/badge/SkillsMP-listed-1f6feb)](https://skillsmp.com)
-[![ClawHub](https://img.shields.io/badge/ClawHub-listed-ff6b35)](https://clawhub.ai)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-2ea44f)](https://agentskills.io)
 
 [English](README.md)
 
-一个用于查询期刊影响因子（JCR IF）的 Claude Code 技能。内置 636 本期刊，其中 635 本为 2025 年影响因子（JCR 2026）；其他期刊由 OpenAlex 给出粗略的引用率。
+一个用于查询期刊影响因子（JCR IF）的通用 Agent 技能。内置 636 本期刊，其中 635 本为 2025 年影响因子（JCR 2026）；其他期刊由 OpenAlex 给出粗略的引用率。
 
 <img src="https://raw.githubusercontent.com/Agents365-ai/journal-if/main/docs/workflow_CN.drawio.png" width="600" alt="工作流程">
 
 ## 功能特性
 
-| 功能 | 原生 Claude Code | Journal IF |
+| 功能 | 未安装技能的 Agent | Journal IF |
 |------|-----------------|------------|
 | 影响因子查询 | 可能产生幻觉 / 数据过时 | 精选 CSV，每个数值都注明数据年份和来源 |
 | 批量处理 | 不支持 | 每行一个期刊名，部分成功信封 |
@@ -47,20 +45,13 @@
 技能本体位于 `skills/journal-if/`：
 
 ```bash
-# 任意 Agent（Claude Code、Cursor、Copilot 等）
 npx skills add Agents365-ai/journal-if -g
 ```
 
-也可以手动把 skill bundle 安装到任意支持 `SKILL.md` 的平台：
-
-| 平台 | 安装命令 |
-|---|---|
-| **Claude Code**（全局） | `git clone https://github.com/Agents365-ai/journal-if.git /tmp/ji && cp -r /tmp/ji/skills/journal-if ~/.claude/skills/ && rm -rf /tmp/ji` |
-| **Claude Code**（项目） | `git clone https://github.com/Agents365-ai/journal-if.git /tmp/ji && cp -r /tmp/ji/skills/journal-if .claude/skills/ && rm -rf /tmp/ji` |
-| **OpenClaw**（全局） | 把上面命令里的 `~/.claude/skills/` 换成 `~/.openclaw/skills/` |
+也可以把 `skills/journal-if/` 文件夹复制到任意支持 `SKILL.md` 的 Agent 的技能目录。
 
 或者直接克隆仓库运行 CLI —— 纯 Python 3.9+ 标准库实现，
-无任何第三方依赖，在 macOS、Linux、Windows 上均可运行：
+无任何第三方依赖：
 
 ```bash
 git clone https://github.com/Agents365-ai/journal-if.git
@@ -73,7 +64,7 @@ python3 journal_if.py schema              # 完整机器可读的 CLI 契约
 
 ### 自然语言
 
-直接向 Claude 提问：
+直接向你的 Agent 提问：
 
 - "Nature Medicine 的影响因子是多少？"
 - "比较一下 Cell 和 Science 的影响因子"

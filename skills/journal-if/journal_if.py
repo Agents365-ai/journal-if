@@ -30,7 +30,7 @@ from urllib.request import Request, urlopen
 # Constants
 # ---------------------------------------------------------------------------
 
-CLI_VERSION = "1.1.0"
+CLI_VERSION = "1.1.1"
 SCHEMA_VERSION = "1.1.0"
 
 # Exit codes

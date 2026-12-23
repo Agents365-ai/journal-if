@@ -6,19 +6,17 @@
 [![Latest Release](https://img.shields.io/github/v/release/Agents365-ai/journal-if?logo=github)](https://github.com/Agents365-ai/journal-if/releases/latest)
 [![Last Commit](https://img.shields.io/github/last-commit/Agents365-ai/journal-if?logo=github)](https://github.com/Agents365-ai/journal-if/commits/main)
 
-[![SkillsMP](https://img.shields.io/badge/SkillsMP-listed-1f6feb)](https://skillsmp.com)
-[![ClawHub](https://img.shields.io/badge/ClawHub-listed-ff6b35)](https://clawhub.ai)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-2ea44f)](https://agentskills.io)
 
 [中文](README_CN.md)
 
-A Claude Code skill for looking up journal impact factors (JCR IF). Bundled with 636 journals, 635 of them with a 2025 JIF (JCR 2026), plus an OpenAlex fallback that gives a rough citation rate for other journals.
+An agent skill for looking up journal impact factors (JCR IF). Bundled with 636 journals, 635 of them with a 2025 JIF (JCR 2026), plus an OpenAlex fallback that gives a rough citation rate for other journals.
 
 <img src="https://raw.githubusercontent.com/Agents365-ai/journal-if/main/docs/workflow.drawio.png" width="600" alt="Workflow">
 
 ## Features
 
-| Feature | Native Claude Code | Journal IF |
+| Feature | Agent without the skill | Journal IF |
 |---------|-------------------|------------|
 | Impact factor lookup | Hallucination / stale data | Curated CSV; every value carries its data year and source |
 | Batch processing | Not supported | One journal per line, partial-success envelope |
@@ -47,21 +45,14 @@ Confirm a value in JCR before you cite it in a formal document.
 The skill bundle lives at `skills/journal-if/`:
 
 ```bash
-# Any agent (Claude Code, Cursor, Copilot, …)
 npx skills add Agents365-ai/journal-if -g
 ```
 
-Or install the skill bundle manually into any `SKILL.md`-aware platform:
-
-| Platform | Install |
-|---|---|
-| **Claude Code** (global) | `git clone https://github.com/Agents365-ai/journal-if.git /tmp/ji && cp -r /tmp/ji/skills/journal-if ~/.claude/skills/ && rm -rf /tmp/ji` |
-| **Claude Code** (project) | `git clone https://github.com/Agents365-ai/journal-if.git /tmp/ji && cp -r /tmp/ji/skills/journal-if .claude/skills/ && rm -rf /tmp/ji` |
-| **OpenClaw** (global) | replace `~/.claude/skills/` with `~/.openclaw/skills/` in the recipe above |
+Or copy the `skills/journal-if/` folder into the skills directory of any agent
+that reads `SKILL.md`.
 
 Or just clone the repo and run the CLI directly — it is pure Python 3.9+
-standard library with no third-party dependencies, and works on macOS, Linux,
-and Windows:
+standard library with no third-party dependencies:
 
 ```bash
 git clone https://github.com/Agents365-ai/journal-if.git
@@ -74,7 +65,7 @@ python3 journal_if.py schema              # full machine-readable CLI contract
 
 ### Natural Language
 
-Ask Claude directly:
+Ask your agent:
 
 - "What's the impact factor of Nature Medicine?"
 - "Compare the IF of Cell and Science"

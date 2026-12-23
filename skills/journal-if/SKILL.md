@@ -1,24 +1,13 @@
 ---
 name: journal-if
-description: Use when looking up journal impact factors (JCR IF), checking a journal's impact factor by name, comparing IF across journals, or answering questions about "影响因子" / "impact factor" / "IF". Triggers on "impact factor", "journal IF", "影响因子", "JCR", "IF score", "journal rank", "which journal has higher IF", "what is the IF of". PROACTIVELY USE when user mentions journal prestige, publication venue quality, or manuscript submission target evaluation.
-allowed-tools: Bash, Read, Write, Edit, Glob, Grep
-# --- Claude Code fields above, OpenClaw/SkillsMP fields below ---
-author: Agents365-ai
-category: Academic Research
-version: 1.1.0
-created: 2026-07-14
-updated: 2026-12-24
-github: https://github.com/Agents365-ai/journal-if
-homepage: https://github.com/Agents365-ai/journal-if
+description: Use when looking up journal impact factors (JCR IF), checking a journal's impact factor by name, comparing IF across journals, or answering questions about "影响因子" / "impact factor" / "IF". Triggers on "impact factor", "journal IF", "影响因子", "JCR", "IF score", "journal rank", "which journal has higher IF", "what is the IF of". Also use when the user mentions journal prestige, publication venue quality, or manuscript submission target evaluation.
+license: CC-BY-NC-4.0
+compatibility: Python 3.9+, standard library only. Network access is optional.
 metadata:
-  version: 1.1.0
-  openclaw:
-    requires:
-      bins:
-        - python3
-    emoji: "📊"
-    homepage: https://github.com/Agents365-ai/journal-if
-    os: ["macos", "linux", "windows"]
+  author: Agents365-ai
+  version: "1.1.1"
+  updated: "2026-12-24"
+  homepage: https://github.com/Agents365-ai/journal-if
 ---
 
 # Journal Impact Factor Lookup
@@ -30,6 +19,8 @@ Look up journal impact factors using a two-source cascade: bundled CSV cache (63
 **Report the data year and `note` with every number.** 635 of the 636 bundled journals have a 2025 JIF (JCR 2026). eLife is the exception: easyScholar returned no JIF for it on 2026-12-24, so its row is still the 2023 value; do not present that as current.
 
 ## Quick Reference
+
+Run the commands from the directory that contains this file, or give the full path to `journal_if.py`.
 
 | User wants... | Tier | Command |
 | --------------- | ------ | --------- |
