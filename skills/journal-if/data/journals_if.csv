@@ -1,0 +1,644 @@
+name,impact_factor,year,category,issn,abbrev,june_jif,status
+Nature,56.1,2025,Multidisciplinary Sciences,0028-0836,,,easyscholar
+Science,47.3,2025,Multidisciplinary Sciences,0036-8075,,,easyscholar
+Cell,45.1,2025,Cell Biology; Biochemistry & Molecular Biology,0092-8674,,,easyscholar
+Nature Medicine,52.3,2025,"Medicine, Research & Experimental",1078-8956,NAT MED,52.5,reload
+Nature Reviews Cancer,60.7,2025,Oncology,1474-175X,,,easyscholar
+Nature Reviews Immunology,62.2,2025,Immunology,1474-1733,NAT REV IMMUNOL,47.1,reload
+Nature Reviews Molecular Cell Biology,118.0,2025,Cell Biology,1471-0072,,,easyscholar
+Nature Reviews Drug Discovery,91.2,2025,Pharmacology & Pharmacy; Biotechnology & Applied Microbiology,1474-1776,,,easyscholar
+Nature Genetics,25.5,2025,Genetics & Heredity,1061-4036,,,easyscholar
+Nature Biotechnology,44.5,2025,Biotechnology & Applied Microbiology,1087-0156,,,easyscholar
+Nature Immunology,26.5,2025,Immunology,1529-2908,,,easyscholar
+Nature Neuroscience,20.3,2025,Neuroscience,1097-6256,,,easyscholar
+Nature Methods,28.2,2025,Biochemical Research Methods,1548-7091,NAT METHODS,28.3,reload
+Nature Materials,38.0,2025,"Materials Science, Multidisciplinary",1476-1122,,,easyscholar
+Nature Nanotechnology,37.7,2025,"Nanoscience & Nanotechnology; Materials Science, Multidisciplinary",1748-3387,NAT NANOTECHNOL,37.5,reload
+Nature Communications,18.1,2025,Multidisciplinary Sciences,2041-1723,,,easyscholar
+Nature Cell Biology,22.7,2025,Cell Biology,1465-7392,,,easyscholar
+Nature Chemical Biology,15.8,2025,Biochemistry & Molecular Biology,1552-4450,,,easyscholar
+Nature Microbiology,18.7,2025,Microbiology,2058-5276,,,easyscholar
+Nature Metabolism,27.5,2025,Endocrinology & Metabolism,2522-5812,,,easyscholar
+The Lancet,109.0,2025,"Medicine, General & Internal",0140-6736,,,easyscholar
+The Lancet Oncology,33.7,2025,Oncology,1470-2045,,,easyscholar
+The Lancet Neurology,54.6,2025,Clinical Neurology,1474-4422,,,easyscholar
+The Lancet Infectious Diseases,29.4,2025,Infectious Diseases,1473-3099,,,easyscholar
+The Lancet Respiratory Medicine,34.2,2025,Respiratory System; Critical Care Medicine,2213-2600,LANCET RESP MED,34.7,reload
+The Lancet Gastroenterology & Hepatology,39.1,2025,Gastroenterology & Hepatology,2468-1253,,,easyscholar
+The Lancet Psychiatry,21.1,2025,Psychiatry,2215-0366,,,easyscholar
+The Lancet Global Health,22.5,2025,"Public, Environmental & Occupational Health",2214-109X,,,easyscholar
+The Lancet Public Health,26.5,2025,"Public, Environmental & Occupational Health",2468-2667,,,easyscholar
+The Lancet Digital Health,25.7,2025,Medical Informatics; Health Care Sciences & Services,2589-7500,LANCET DIGIT HEALTH,25.5,reload
+The Lancet Microbe,21.9,2025,Microbiology; Infectious Diseases,2666-5247,,,easyscholar
+JAMA,65.4,2025,"Medicine, General & Internal",0098-7484,,,easyscholar
+JAMA Oncology,23.9,2025,Oncology,2374-2437,,,easyscholar
+JAMA Neurology,23.6,2025,Clinical Neurology,2168-6149,,,easyscholar
+JAMA Internal Medicine,26.3,2025,"Medicine, General & Internal",2168-6106,,,easyscholar
+JAMA Pediatrics,17.2,2025,Pediatrics,2168-6203,JAMA PEDIATR,17.1,reload
+JAMA Surgery,15.6,2025,Surgery,2168-6254,,,easyscholar
+JAMA Psychiatry,18.0,2025,Psychiatry,2168-622X,,,easyscholar
+JAMA Cardiology,15.2,2025,Cardiac & Cardiovascular Systems,2380-6583,,,easyscholar
+JAMA Dermatology,10.9,2025,Dermatology,2168-6068,,,easyscholar
+JAMA Network Open,11.7,2025,"Medicine, General & Internal",2574-3805,,,easyscholar
+New England Journal of Medicine,85.0,2025,"Medicine, General & Internal",0028-4793,NEW ENGL J MED,84.5,reload
+BMJ,55.1,2025,"Medicine, General & Internal",0959-8138,,,easyscholar
+Annals of Internal Medicine,17.3,2025,"Medicine, General & Internal",0003-4819,ANN INTERN MED,17.2,reload
+Nature Reviews Clinical Oncology,94.6,2025,Oncology,1759-4774,,,easyscholar
+Nature Reviews Gastroenterology & Hepatology,57.5,2025,Gastroenterology & Hepatology,1759-5045,,,easyscholar
+Nature Reviews Cardiology,50.2,2025,Cardiac & Cardiovascular Systems,1759-5002,,,easyscholar
+Nature Reviews Endocrinology,39.1,2025,Endocrinology & Metabolism,1759-5029,,,easyscholar
+Nature Reviews Nephrology,46.7,2025,Urology & Nephrology,1759-5061,,,easyscholar
+Nature Reviews Neurology,36.9,2025,Clinical Neurology,1759-4758,NAT REV NEUROL,31.2,reload
+Nature Reviews Rheumatology,33.7,2025,Rheumatology,1759-4790,,,easyscholar
+Nature Reviews Disease Primers,79.8,2025,"Medicine, General & Internal",2056-676X,,,easyscholar
+Cancer Cell,54.5,2025,Oncology; Cell Biology,1535-6108,CANCER CELL,56.1,reload
+Immunity,30.6,2025,Immunology,1074-7613,,,easyscholar
+Cell Metabolism,37.0,2025,Endocrinology & Metabolism; Cell Biology,1550-4131,,,easyscholar
+Cell Stem Cell,23.3,2025,Cell & Tissue Engineering; Cell Biology,1934-5909,,,easyscholar
+Molecular Cell,16.0,2025,Biochemistry & Molecular Biology; Cell Biology,1097-2765,,,easyscholar
+Developmental Cell,9.2,2025,Developmental Biology; Cell Biology,1534-5807,,,easyscholar
+Cancer Discovery,29.2,2025,Oncology,2159-8274,CANCER DISCOV,29.5,reload
+Cancer Research,22.6,2025,Oncology,0008-5472,,,easyscholar
+Clinical Cancer Research,10.9,2025,Oncology,1078-0432,,,easyscholar
+Blood,23.9,2025,Hematology,0006-4971,,,easyscholar
+Circulation,41.4,2025,Cardiac & Cardiovascular Systems; Peripheral Vascular Disease,0009-7322,CIRCULATION,41.3,reload
+Circulation Research,18.0,2025,Cardiac & Cardiovascular Systems; Hematology; Peripheral Vascular Disease,0009-7330,,,easyscholar
+European Heart Journal,43.5,2025,Cardiac & Cardiovascular Systems,0195-668X,EUR HEART J,45.3,reload
+Gastroenterology,29.7,2025,Gastroenterology & Hepatology,0016-5085,,,easyscholar
+Gut,24.9,2025,Gastroenterology & Hepatology,0017-5749,GUT,24.6,reload
+Hepatology,21.3,2025,Gastroenterology & Hepatology,0270-9139,HEPATOLOGY,18,reload
+Journal of Hepatology,40.1,2025,Gastroenterology & Hepatology,0168-8278,,,easyscholar
+Kidney International,21.8,2025,Urology & Nephrology,0085-2538,,,easyscholar
+American Journal of Respiratory and Critical Care Medicine,21.7,2025,Respiratory System; Critical Care Medicine,1073-449X,,,easyscholar
+European Respiratory Journal,23.9,2025,Respiratory System,0903-1936,EUR RESPIR J,23.8,reload
+Thorax,9.6,2025,Respiratory System,0040-6376,THORAX,9.1,reload
+Diabetes Care,22.6,2025,Endocrinology & Metabolism,0149-5992,,,easyscholar
+Diabetes,9.3,2025,Endocrinology & Metabolism,0012-1797,,,easyscholar
+Diabetologia,10.4,2025,Endocrinology & Metabolism,0012-186X,,,easyscholar
+Annals of the Rheumatic Diseases,24.0,2025,Rheumatology,0003-4967,,,easyscholar
+Arthritis & Rheumatology,9.9,2025,Rheumatology,2326-5191,,,easyscholar
+Brain,12.7,2025,Clinical Neurology; Neuroscience,0006-8950,BRAIN,12.6,reload
+Annals of Neurology,7.5,2025,Clinical Neurology; Neuroscience,0364-5134,,,easyscholar
+Neurology,10.8,2025,Clinical Neurology,0028-3878,NEUROLOGY,8.9,reload
+Neuron,16.9,2025,Neuroscience,0896-6273,,,easyscholar
+Science Translational Medicine,15.6,2025,"Medicine, Research & Experimental; Cell Biology",1946-6234,,,easyscholar
+Science Immunology,16.4,2025,Immunology,2470-9468,,,easyscholar
+Science Advances,13.9,2025,Multidisciplinary Sciences,2375-2548,,,easyscholar
+Science Signaling,7.0,2025,Biochemistry & Molecular Biology; Cell Biology,1945-0877,,,easyscholar
+Proceedings of the National Academy of Sciences,9.5,2025,Multidisciplinary Sciences,0027-8424,,,easyscholar
+PNAS,9.5,2025,Multidisciplinary Sciences,0027-8424,,,easyscholar
+eLife,7.7,2023,Biology,2050-084X,,,legacy
+Cell Reports,7.7,2025,Cell Biology,2211-1247,,,easyscholar
+Cell Reports Medicine,14.0,2025,"Medicine, Research & Experimental; Cell Biology",2666-3791,,,easyscholar
+EMBO Journal,8.7,2025,Biochemistry & Molecular Biology; Cell Biology,0261-4189,EMBO J,8.4,reload
+EMBO Reports,6.4,2025,Biochemistry & Molecular Biology; Cell Biology,1469-221X,EMBO REP,6,reload
+Molecular Systems Biology,7.0,2025,Biochemistry & Molecular Biology,1744-4292,MOL SYST BIOL,6.7,reload
+Genome Biology,9.2,2025,Biotechnology & Applied Microbiology; Genetics & Heredity,1474-760X,,,easyscholar
+Genome Research,6.3,2025,Biochemistry & Molecular Biology; Biotechnology & Applied Microbiology; Genetics & Heredity,1088-9051,,,easyscholar
+Nucleic Acids Research,15.0,2025,Biochemistry & Molecular Biology,0305-1048,,,easyscholar
+PLOS Biology,6.9,2025,Biology,1545-7885,,,easyscholar
+PLOS Medicine,9.9,2025,"Medicine, General & Internal",1549-1676,,,easyscholar
+PLOS ONE,2.8,2025,Multidisciplinary Sciences,1932-6203,,,easyscholar
+Scientific Reports,4.9,2025,Multidisciplinary Sciences,2045-2322,,,easyscholar
+BMC Biology,5.4,2025,Biology,1741-7007,,,easyscholar
+BMC Medicine,8.7,2025,"Medicine, General & Internal",1741-7015,,,easyscholar
+eBioMedicine,11.2,2025,"Medicine, Research & Experimental; Medicine, General & Internal",2352-3964,,,easyscholar
+Journal of Clinical Investigation,14.3,2025,"Medicine, Research & Experimental",0021-9738,,,easyscholar
+Journal of Experimental Medicine,11.6,2025,"Immunology; Medicine, Research & Experimental",0022-1007,,,easyscholar
+Science China Life Sciences,9.6,2025,Biology,1674-7305,,,easyscholar
+Protein & Cell,18.2,2025,Biochemistry & Molecular Biology; Cell Biology,1674-800X,,,easyscholar
+Cell Research,31.1,2025,Cell Biology,1001-0602,,,easyscholar
+Cell Discovery,16.9,2025,Cell Biology,2056-5968,,,easyscholar
+Signal Transduction and Targeted Therapy,81.2,2025,"Biochemistry & Molecular Biology; Cell Biology; Medicine, Research & Experimental",2095-9907,,,easyscholar
+Molecular Cancer,42.2,2025,Oncology; Biochemistry & Molecular Biology,1476-4598,,,easyscholar
+Journal of Hematology & Oncology,47.8,2025,Oncology; Hematology,1756-8722,,,easyscholar
+Experimental and Molecular Medicine,17.5,2025,"Biochemistry & Molecular Biology; Medicine, Research & Experimental",1226-3613,,,easyscholar
+Cellular & Molecular Immunology,23.9,2025,Immunology,1672-7681,,,easyscholar
+Trends in Immunology,13.1,2025,Immunology,1471-4906,,,easyscholar
+Trends in Cell Biology,25.3,2025,Cell Biology,0962-8924,,,easyscholar
+Trends in Biochemical Sciences,14.4,2025,Biochemistry & Molecular Biology,0968-0004,,,easyscholar
+Trends in Genetics,12.9,2025,Genetics & Heredity,0168-9525,,,easyscholar
+Trends in Molecular Medicine,18.1,2025,"Biochemistry & Molecular Biology; Cell Biology; Medicine, Research & Experimental",1471-4914,,,easyscholar
+Trends in Pharmacological Sciences,24.0,2025,Pharmacology & Pharmacy,0165-6147,,,easyscholar
+Trends in Biotechnology,16.6,2025,Biotechnology & Applied Microbiology,0167-7799,,,easyscholar
+Trends in Microbiology,18.7,2025,Microbiology; Biochemistry & Molecular Biology,0966-842X,,,easyscholar
+Trends in Neurosciences,15.7,2025,Neuroscience,0166-2236,,,easyscholar
+Trends in Cancer,21.6,2025,Oncology,2405-8033,,,easyscholar
+Trends in Plant Science,20.7,2025,Plant Sciences,1360-1385,TRENDS PLANT SCI,21.2,reload
+Trends in Ecology & Evolution,17.9,2025,Ecology; Evolutionary Biology; Genetics & Heredity,0169-5347,,,easyscholar
+Annual Review of Immunology,39.8,2025,Immunology,0732-0582,,,easyscholar
+Annual Review of Biochemistry,24.9,2025,Biochemistry & Molecular Biology,0066-4154,,,easyscholar
+Annual Review of Pathology-Mechanisms of Disease,34.5,2025,Pathology,1553-4006,,,easyscholar
+Annual Review of Cancer Biology,5.5,2025,Oncology; Cell Biology,2472-3428,,,easyscholar
+Annual Review of Pharmacology and Toxicology,19.0,2025,Pharmacology & Pharmacy; Toxicology,0362-1642,,,easyscholar
+Annual Review of Physiology,20.3,2025,Physiology,0066-4278,,,easyscholar
+Annual Review of Neuroscience,13.8,2025,Neuroscience,0147-006X,,,easyscholar
+Annual Review of Cell and Developmental Biology,12.5,2025,Cell Biology; Developmental Biology,1081-0706,,,easyscholar
+Annual Review of Microbiology,12.2,2025,Microbiology,0066-4227,,,easyscholar
+Annual Review of Genetics,9.1,2025,Genetics & Heredity,0066-4197,,,easyscholar
+Annual Review of Medicine,18.8,2025,"Medicine, Research & Experimental",0066-4219,,,easyscholar
+Genome Medicine,10.8,2025,Genetics & Heredity,1756-994X,,,easyscholar
+Molecular Therapy,11.4,2025,"Biotechnology & Applied Microbiology; Genetics & Heredity; Medicine, Research & Experimental",1525-0016,,,easyscholar
+Molecular Therapy - Nucleic Acids,6.5,2025,"Medicine, Research & Experimental",2162-2531,,,easyscholar
+Nano Today,10.7,2025,"Nanoscience & Nanotechnology; Materials Science, Multidisciplinary; Chemistry, Multidisciplinary",1748-0132,,,easyscholar
+ACS Nano,17.3,2025,"Nanoscience & Nanotechnology; Chemistry, Multidisciplinary; Chemistry, Physical; Materials Science, Multidisciplinary",1936-0851,,,easyscholar
+Nano Letters,9.1,2025,"Nanoscience & Nanotechnology; Chemistry, Multidisciplinary; Chemistry, Physical; Materials Science, Multidisciplinary; Physics, Applied; Physics, Condensed Matter",1530-6984,,,easyscholar
+Advanced Materials,29.1,2025,"Nanoscience & Nanotechnology; Chemistry, Multidisciplinary; Chemistry, Physical; Materials Science, Multidisciplinary; Physics, Applied; Physics, Condensed Matter",0935-9648,,,easyscholar
+Advanced Functional Materials,19.9,2025,"Nanoscience & Nanotechnology; Chemistry, Multidisciplinary; Chemistry, Physical; Materials Science, Multidisciplinary; Physics, Applied; Physics, Condensed Matter",1616-301X,,,easyscholar
+Advanced Science,14.1,2025,"Nanoscience & Nanotechnology; Chemistry, Multidisciplinary; Materials Science, Multidisciplinary",2198-3844,,,easyscholar
+Angewandte Chemie International Edition,17.6,2025,"Chemistry, Multidisciplinary",1433-7851,,,easyscholar
+Journal of the American Chemical Society,16.6,2025,"Chemistry, Multidisciplinary",0002-7863,,,easyscholar
+Chemical Reviews,64.3,2025,"Chemistry, Multidisciplinary",0009-2665,CHEM REV,64.2,reload
+Chemical Society Reviews,48.3,2025,"Chemistry, Multidisciplinary",0306-0012,,,easyscholar
+Accounts of Chemical Research,18.0,2025,"Chemistry, Multidisciplinary",0001-4842,,,easyscholar
+Energy & Environmental Science,30.5,2025,"Chemistry, Multidisciplinary; Energy & Fuels; Engineering, Chemical; Environmental Sciences",1754-5692,,,easyscholar
+Joule,37.1,2025,"Chemistry, Physical; Energy & Fuels; Materials Science, Multidisciplinary",2542-4351,,,easyscholar
+Matter,15.7,2025,"Materials Science, Multidisciplinary",2590-2393,,,easyscholar
+Chem,19.1,2025,"Chemistry, Multidisciplinary",2451-9294,,,easyscholar
+Physical Review Letters,9.4,2025,"Physics, Multidisciplinary",0031-9007,,,easyscholar
+Physical Review X,16.8,2025,"Physics, Multidisciplinary",2160-3308,,,easyscholar
+Reviews of Modern Physics,48.9,2025,"Physics, Multidisciplinary",0034-6861,,,easyscholar
+Physics Reports,27.5,2025,"Physics, Multidisciplinary",0370-1573,,,easyscholar
+Nature Physics,18.0,2025,"Physics, Multidisciplinary",1745-2473,,,easyscholar
+Nature Photonics,38.1,2025,"Optics; Physics, Applied",1749-4885,,,easyscholar
+Nature Chemistry,24.5,2025,"Chemistry, Multidisciplinary",1755-4330,,,easyscholar
+Nature Catalysis,48.3,2025,"Chemistry, Physical",2520-1158,,,easyscholar
+Nature Energy,70.1,2025,"Energy & Fuels; Materials Science, Multidisciplinary",2058-7546,,,easyscholar
+Nature Climate Change,26.9,2025,Environmental Sciences; Environmental Studies; Meteorology & Atmospheric Sciences,1758-678X,,,easyscholar
+Nature Geoscience,20.6,2025,"Geosciences, Multidisciplinary",1752-0894,,,easyscholar
+Nature Ecology & Evolution,17.1,2025,Ecology; Evolutionary Biology,2397-334X,,,easyscholar
+The Innovation,39.5,2025,Multidisciplinary Sciences,2666-6758,,,easyscholar
+Science Bulletin,20.7,2025,Multidisciplinary Sciences,2095-9273,,,easyscholar
+National Science Review,18.1,2025,Multidisciplinary Sciences,2095-5138,,,easyscholar
+Research,12.9,2025,Multidisciplinary Sciences,2096-5168,,,easyscholar
+Journal of Clinical Oncology,46.2,2025,Oncology,0732-183X,J CLIN ONCOL,44.7,reload
+Lancet Oncology,33.7,2025,Oncology,1470-2045,,,easyscholar
+Annals of Oncology,80.4,2025,Oncology,0923-7534,,,easyscholar
+JAMA Oncology,23.9,2025,Oncology,2374-2437,,,easyscholar
+Neuro-Oncology,13.2,2025,Oncology; Clinical Neurology,1522-8517,NEURO-ONCOLOGY,13.1,reload
+Hepatology,21.3,2025,Gastroenterology & Hepatology,0270-9139,HEPATOLOGY,18,reload
+Allergy,11.3,2025,Allergy; Immunology,0105-4538,,,easyscholar
+Journal of Allergy and Clinical Immunology,11.7,2025,Allergy; Immunology,0091-6749,,,easyscholar
+Leukemia,8.8,2025,Oncology; Hematology,0887-6924,,,easyscholar
+Microbiome,14.9,2025,Microbiology,2049-2618,,,easyscholar
+ISME Journal,10.2,2025,Ecology; Microbiology,1751-7362,,,easyscholar
+Cell Host & Microbe,23.2,2025,Microbiology; Parasitology; Virology,1931-3128,,,easyscholar
+Nature Aging,25.0,2025,Cell Biology; Geriatrics & Gerontology,2662-8465,,,easyscholar
+Aging Cell,7.7,2025,Cell Biology; Geriatrics & Gerontology,1474-9718,,,easyscholar
+Biological Psychiatry,10.3,2025,Neuroscience; Psychiatry,0006-3223,,,easyscholar
+Molecular Psychiatry,10.4,2025,Biochemistry & Molecular Biology; Neuroscience; Psychiatry,1359-4184,,,easyscholar
+Neuropsychopharmacology,7.6,2025,Neuroscience; Pharmacology & Pharmacy; Psychiatry,0893-133X,,,easyscholar
+American Journal of Psychiatry,15.9,2025,Psychiatry,0002-953X,,,easyscholar
+World Psychiatry,79.5,2025,Psychiatry,1723-8617,,,easyscholar
+Lancet Psychiatry,21.1,2025,Psychiatry,2215-0366,,,easyscholar
+Briefings in Bioinformatics,7.3,2025,Biochemical Research Methods; Biotechnology & Applied Microbiology; Mathematical & Computational Biology,1467-5463,,,easyscholar
+Bioinformatics,5.5,2025,Biochemical Research Methods; Biotechnology & Applied Microbiology; Mathematical & Computational Biology,1367-4803,,,easyscholar
+Nature Computational Science,20.3,2025,"Computer Science, Interdisciplinary Applications; Multidisciplinary Sciences",2662-8457,,,easyscholar
+Nano Research,9.4,2025,"Nanoscience & Nanotechnology; Chemistry, Physical; Materials Science, Multidisciplinary; Physics, Applied",1998-0124,,,easyscholar
+Theranostics,14.9,2025,"Medicine, Research & Experimental",1838-7640,,,easyscholar
+Acta Pharmaceutica Sinica B,14.6,2025,Pharmacology & Pharmacy,2211-3835,,,easyscholar
+Pharmacological Reviews,20.3,2025,Pharmacology & Pharmacy,0031-6997,,,easyscholar
+Advanced Drug Delivery Reviews,21.0,2025,Pharmacology & Pharmacy,0169-409X,,,easyscholar
+Journal of Controlled Release,12.4,2025,"Pharmacology & Pharmacy; Chemistry, Multidisciplinary",0168-3659,,,easyscholar
+Biomaterials,13.6,2025,"Engineering, Biomedical; Materials Science, Biomaterials",0142-9612,,,easyscholar
+Bioactive Materials,23.6,2025,"Engineering, Biomedical; Materials Science, Biomaterials",2452-199X,,,easyscholar
+Acta Biomaterialia,10.4,2025,"Engineering, Biomedical; Materials Science, Biomaterials",1742-7061,,,easyscholar
+Redox Biology,16.2,2025,Biochemistry & Molecular Biology,2213-2317,,,easyscholar
+Free Radical Biology and Medicine,8.0,2025,Biochemistry & Molecular Biology; Endocrinology & Metabolism,0891-5849,,,easyscholar
+Autophagy,18.6,2025,Cell Biology,1554-8627,,,easyscholar
+Seminars in Cancer Biology,20.3,2025,Oncology,1044-579X,,,easyscholar
+Seminars in Immunology,11.5,2025,Immunology,1044-5323,,,easyscholar
+Seminars in Cell & Developmental Biology,6.7,2025,Cell Biology; Developmental Biology,1084-9521,,,easyscholar
+Seminars in Immunopathology,11.5,2025,Immunology; Pathology,1863-2297,,,easyscholar
+Cell Death & Differentiation,13.6,2025,Biochemistry & Molecular Biology; Cell Biology,1350-9047,,,easyscholar
+Cell Death & Disease,12.1,2025,Cell Biology,2041-4889,CELL DEATH DIS,12.2,reload
+Oncogene,9.1,2025,Oncology; Biochemistry & Molecular Biology; Cell Biology; Genetics & Heredity,0950-9232,,,easyscholar
+EMBO Molecular Medicine,8.3,2025,"Medicine, Research & Experimental",1757-4676,EMBO MOL MED,7.9,reload
+Clinical Infectious Diseases,8.4,2025,Infectious Diseases; Immunology; Microbiology,1058-4838,CLIN INFECT DIS,8.3,reload
+Emerging Infectious Diseases,7.9,2025,Infectious Diseases; Immunology,1080-6040,,,easyscholar
+Cell Systems,7.5,2025,Biochemistry & Molecular Biology; Cell Biology,2405-4712,,,easyscholar
+Cell Genomics,8.4,2025,Genetics & Heredity; Cell Biology,2666-979X,,,easyscholar
+Patterns,10.8,2025,"Computer Science, Interdisciplinary Applications",2666-3899,,,easyscholar
+Med,13.3,2025,"Medicine, Research & Experimental; Cell Biology; Medicine, General & Internal",2666-6340,,,easyscholar
+Chem Catalysis,10.7,2025,"Chemistry, Physical",2667-1093,,,easyscholar
+One Earth,15.5,2025,Environmental Sciences; Environmental Studies; Green & Sustainable Science & Technology,2590-3322,,,easyscholar
+JACC,22.3,2025,Cardiac & Cardiovascular Systems,0735-1097,,,easyscholar
+European Journal of Heart Failure,10.7,2025,Cardiac & Cardiovascular Systems,1388-9842,EUR J HEART FAIL,10.3,reload
+Cardiovascular Research,12.5,2025,Cardiac & Cardiovascular Systems,0008-6363,,,easyscholar
+Genes & Development,7.4,2025,Cell Biology; Developmental Biology; Genetics & Heredity,0890-9369,,,easyscholar
+Development,4.0,2025,Developmental Biology,0950-1991,,,easyscholar
+Plant Cell,13.5,2025,Biochemistry & Molecular Biology; Cell Biology; Plant Sciences,1040-4651,,,easyscholar
+New Phytologist,8.7,2025,Plant Sciences,0028-646X,,,easyscholar
+Molecular Plant,32.7,2025,Biochemistry & Molecular Biology; Plant Sciences,1674-2052,,,easyscholar
+Plant Biotechnology Journal,12.8,2025,Biotechnology & Applied Microbiology; Plant Sciences,1467-7644,,,easyscholar
+Journal of Integrative Plant Biology,12.5,2025,Biochemistry & Molecular Biology; Plant Sciences,1672-9072,,,easyscholar
+FEMS Microbiology Reviews,16.9,2025,Microbiology,0168-6445,,,easyscholar
+Clinical Microbiology Reviews,20.7,2025,Microbiology,0893-8512,,,easyscholar
+Lancet Microbe,21.9,2025,Microbiology; Infectious Diseases,2666-5247,,,easyscholar
+Cell Chemical Biology,9.0,2025,Biochemistry & Molecular Biology,2451-9456,,,easyscholar
+Current Biology,7.7,2025,Biology; Biochemistry & Molecular Biology; Cell Biology; Neuroscience,0960-9822,,,easyscholar
+eLife,7.7,2023,Biology,2050-084X,,,legacy
+Journal of Cell Biology,6.1,2025,Cell Biology,0021-9525,,,easyscholar
+Journal of Biological Chemistry,4.1,2025,Biochemistry & Molecular Biology,0021-9258,,,easyscholar
+FASEB Journal,4.3,2025,Biochemistry & Molecular Biology; Biology; Cell Biology,0892-6638,,,easyscholar
+FEBS Journal,4.2,2025,Biochemistry & Molecular Biology,1742-464X,,,easyscholar
+Biochemical Journal,3.9,2025,Biochemistry & Molecular Biology,0264-6021,,,easyscholar
+Biochemical and Biophysical Research Communications,2.5,2025,Biochemistry & Molecular Biology; Biophysics,0006-291X,,,easyscholar
+International Journal of Biological Macromolecules,8.7,2025,"Biochemistry & Molecular Biology; Chemistry, Applied; Polymer Science",0141-8130,,,easyscholar
+International Journal of Molecular Sciences,5.6,2025,"Biochemistry & Molecular Biology; Chemistry, Multidisciplinary",1422-0067,,,easyscholar
+Journal of Molecular Biology,4.7,2025,Biochemistry & Molecular Biology,0022-2836,,,easyscholar
+ELife,7.7,2023,Biology,2050-084X,,,legacy
+AACE CLINICAL CASE REPORTS,1.0,2025,,,AACE CLIN CASE REP,0.9,reload
+ACADEMIC MEDICINE,5.0,2025,,,ACAD MED,4.5,reload
+ACM TRANSACTIONS ON AUTONOMOUS AND ADAPTIVE SYSTEMS,5.4,2025,,,ACM T AUTON ADAP SYS,5.2,reload
+ACS APPLIED MATERIALS & INTERFACES,7.9,2025,,,ACS APPL MATER INTER,7.8,reload
+ACSMS HEALTH & FITNESS JOURNAL,2.0,2025,,,ACSMS HEALTH FIT J,1.9,reload
+ACTA CYTOLOGICA,1.6,2025,,,ACTA CYTOL,1.5,reload
+ACTA ECOLOGICA SINICA,5.0,2025,,,ACTA ECOL SINICA,14.2,reload
+ACTA OPHTHALMOLOGICA,3.1,2025,,,ACTA OPHTHALMOL,3,reload
+ACTA PAEDIATRICA,2.0,2025,,,ACTA PAEDIATR,1.8,reload
+ACTA PAULISTA DE ENFERMAGEM,1.0,2025,,,ACTA PAUL ENFERM,0.9,reload
+ACTA STOMATOLOGICA CROATICA,1.9,2025,,,ACTA STOMATOL CROAT,1.8,reload
+ADULT LEARNING,2.4,2025,,,ADULT LEARN,2.3,reload
+ADVANCES IN NEONATAL CARE,1.7,2025,,,ADV NEONAT CARE,1.6,reload
+AIDS,3.0,2025,,,AIDS,2.9,reload
+ALCOHOL-CLINICAL AND EXPERIMENTAL RESEARCH,2.5,2025,,,ALCOHOL CLIN EXP RES,2.4,reload
+AMERICAN CERAMIC SOCIETY BULLETIN,0.4,2025,,,AM CERAM SOC BULL,0.5,reload
+AMERICAN JOURNAL OF GASTROENTEROLOGY,9.5,2025,,,AM J GASTROENTEROL,8.5,reload
+AMERICAN JOURNAL OF HEMATOLOGY,11.7,2025,,,AM J HEMATOL,9.4,reload
+AMERICAN JOURNAL OF NURSING,2.2,2025,,,AM J NURS,2.1,reload
+AMERICAN JOURNAL OF RESPIRATORY CELL AND MOLECULAR BIOLOGY,5.5,2025,,,AM J RESP CELL MOL,5.4,reload
+AMERICAN MINERALOGIST,2.7,2025,,,AM MINERAL,2.6,reload
+AMPHIBIAN & REPTILE CONSERVATION,1.2,2025,,,AMPHIB REPTILE CONSE,1.1,reload
+ANAESTHESIA AND INTENSIVE CARE,1.7,2025,,,ANAESTH INTENS CARE,1.5,reload
+ANAESTHESIA REPORTS,1.6,2025,,,ANAESTH REP,1.1,reload
+ANAESTHESIA,9.8,2025,,,ANAESTHESIA,7.4,reload
+ANESTHESIA AND ANALGESIA,5.0,2025,,,ANESTH ANALG,4.7,reload
+ANNALS ACADEMY OF MEDICINE SINGAPORE,2.8,2025,,,ANN ACAD MED SINGAP,2.9,reload
+ANNALS OF THE AMERICAN THORACIC SOCIETY,6.1,2025,,,ANN AM THORAC SOC,6,reload
+ANNALS OF BOTANY,4.2,2025,,,ANN BOT-LONDON,4.1,reload
+ANNALS OF EMERGENCY MEDICINE,6.9,2025,,,ANN EMERG MED,6.5,reload
+ANNALS OF OPERATIONS RESEARCH,4.0,2025,,,ANN OPER RES,4.1,reload
+ANZ JOURNAL OF SURGERY,1.8,2025,,,ANZ J SURG,1.5,reload
+AORN JOURNAL,1.6,2025,,,AORN J,1.7,reload
+APPLIED PHYSIOLOGY NUTRITION AND METABOLISM,2.5,2025,,,APPL PHYSIOL NUTR ME,2.4,reload
+ARCHIVES OF DISEASE IN CHILDHOOD,3.5,2025,,,ARCH DIS CHILD,3.4,reload
+ARCHIV FUR RELIGIONSGESCHICHTE,0.3,2025,,,ARCH RELIG,0.2,reload
+AUTISM IN ADULTHOOD,5.1,2025,,,AUTISM ADULTHOOD,4.2,reload
+BULLETIN OF THE SEISMOLOGICAL SOCIETY OF AMERICA,3.2,2025,,,B SEISMOL SOC AM,3.1,reload
+BEHAVIORAL AND BRAIN SCIENCES,13.5,2025,,,BEHAV BRAIN SCI,8.2,reload
+BEHAVIOR RESEARCH METHODS,5.1,2025,,,BEHAV RES METHODS,5,reload
+BIOCHEMISTRY AND CELL BIOLOGY,2.4,2025,,,BIOCHEM CELL BIOL,2.2,reload
+BIOCHEMISTRY,2.6,2025,,,BIOCHEMISTRY-US,2.7,reload
+BIO-DESIGN AND MANUFACTURING,8.0,2025,,,BIO-DES MANUF,7.9,reload
+BIOSCIENCE,9.7,2025,,,BIOSCIENCE,9.5,reload
+BJS-BRITISH JOURNAL OF SURGERY,9.6,2025,,,BJS-BRIT J SURG,9.4,reload
+BJU INTERNATIONAL,4.3,2025,,,BJU INT,4.1,reload
+BMC GLOBAL AND PUBLIC HEALTH,4.9,2025,,,BMC GLOB PUBLIC HEAL,5.1,reload
+BME FRONTIERS,9.2,2025,,,BME FRONT,9.1,reload
+BMJ EVIDENCE-BASED MEDICINE,12.7,2025,,,BMJ EVID-BASED MED,10.8,reload
+BMJ MEDICINE,9.4,2025,,,BMJ MED,9.3,reload
+"BMJ NUTRITION, PREVENTION & HEALTH",2.5,2025,,,BMJ NUTR PREV HLTH,2.6,reload
+BMJ SEXUAL & REPRODUCTIVE HEALTH,3.3,2025,,,BMJ SEX REPROD HEAL,3.2,reload
+BRITISH JOURNAL OF DERMATOLOGY,10.8,2025,,,BRIT J DERMATOL,8.2,reload
+BRITISH JOURNAL OF HAEMATOLOGY,3.7,2025,,,BRIT J HAEMATOL,3.6,reload
+BRITISH JOURNAL OF SPORTS MEDICINE,16.7,2025,,,BRIT J SPORT MED,15.5,reload
+CAHIERS D HISTOIRE RUSSE EST-EUROPEENNE CAUCASIENNE ET CENTRASIATIQUE,0.1,2025,,,CAH HIST RUSSE EST-E,0.2,reload
+CAHIERS DU MONDE RUSSE,0.3,2025,,,CAH MONDE RUSSE,0.2,reload
+CANADIAN GEOTECHNICAL JOURNAL,4.4,2025,,,CAN GEOTECH J,4.3,reload
+CANADIAN JOURNAL OF EARTH SCIENCES,1.7,2025,,,CAN J EARTH SCI,1.6,reload
+CANADIAN JOURNAL OF MICROBIOLOGY,2.5,2025,,,CAN J MICROBIOL,2.4,reload
+CANADIAN JOURNAL OF PHYSIOLOGY AND PHARMACOLOGY,1.9,2025,,,CAN J PHYSIOL PHARM,1.8,reload
+CANADIAN JOURNAL OF SOIL SCIENCE,1.8,2025,,,CAN J SOIL SCI,1.7,reload
+CANADIAN MEDICAL ASSOCIATION JOURNAL,12.9,2025,,,CAN MED ASSOC J,8.6,reload
+CANCER IMMUNOLOGY RESEARCH,8.0,2025,,,CANCER IMMUNOL RES,7.9,reload
+CELL INSIGHT,6.3,2025,,,CELL INSIGHT,6.4,reload
+CHEMSUSCHEM,6.0,2025,,,CHEMSUSCHEM,5.9,reload
+CHEST,10.2,2025,,,CHEST,9.8,reload
+CHINA GEOLOGY,5.2,2025,,,CHINA GEOL,5.1,reload
+CITIZEN SCIENCE-THEORY AND PRACTICE,2.4,2025,,,CITIZ SCI-THEOR PRAC,2.3,reload
+CLINICAL AND EXPERIMENTAL ALLERGY,7.6,2025,,,CLIN EXP ALLERGY,5,reload
+CLINICAL AND EXPERIMENTAL DERMATOLOGY,3.0,2025,,,CLIN EXP DERMATOL,2.8,reload
+CLINICAL HEMORHEOLOGY AND MICROCIRCULATION,1.6,2025,,,CLIN HEMORHEOL MICRO,1.7,reload
+CLINICAL ONCOLOGY,2.6,2025,,,CLIN ONCOL-UK,2.5,reload
+CLINICAL ORTHOPAEDICS AND RELATED RESEARCH,4.8,2025,,,CLIN ORTHOP RELAT R,4.3,reload
+CNS & NEUROLOGICAL DISORDERS-DRUG TARGETS,3.4,2025,,,CNS NEUROL DISORD-DR,3.3,reload
+COMMUNIST AND POST-COMMUNIST STUDIES,1.1,2025,,,COMMUNIS POST-COMMUN,0.9,reload
+COMPUTER,3.2,2025,,,COMPUTER,2.2,reload
+CONSTRUCTIVIST FOUNDATIONS,3.5,2025,,,CONSTR FOUND,2.7,reload
+CONSUMPTION AND SOCIETY,3.2,2025,,,CONSUM SOC,3.1,reload
+CREATIVE NURSING,2.6,2025,,,CREAT NURS,2.5,reload
+CUADERNOS DE GESTION,2.7,2025,,,CUAD GEST,2.5,reload
+CURRENT OPINION IN CLINICAL NUTRITION AND METABOLIC CARE,3.9,2025,,,CURR OPIN CLIN NUTR,3.8,reload
+CURRENT OPINION IN GASTROENTEROLOGY,2.9,2025,,,CURR OPIN GASTROEN,2.8,reload
+CURRENT OPINION IN HIV AND AIDS,3.5,2025,,,CURR OPIN HIV AIDS,3.4,reload
+CURRENT OPINION IN LIPIDOLOGY,4.7,2025,,,CURR OPIN LIPIDOL,4.5,reload
+CURRENT OPINION IN OTOLARYNGOLOGY & HEAD AND NECK SURGERY,1.6,2025,,,CURR OPIN OTOLARYNGO,1.4,reload
+CURRENT OPINION IN RHEUMATOLOGY,5.5,2025,,,CURR OPIN RHEUMATOL,5.4,reload
+DERMATOLOGIE,0.7,2025,,,DERMATOLOGIE,0.6,reload
+DEVICE,9.0,2025,,,DEVICE,8.7,reload
+DIGESTIVE ENDOSCOPY,5.1,2025,,,DIGEST ENDOSC,3.6,reload
+DISEASES OF THE COLON & RECTUM,3.6,2025,,,DIS COLON RECTUM,3.1,reload
+DYNA,0.7,2025,,,DYNA-BILBAO,0.6,reload
+ECONOMICS AND ENVIRONMENT,1.1,2025,,,ECON ENVIRON-POL,1.8,reload
+EMERGENCY MEDICINE JOURNAL,2.9,2025,,,EMERG MED J,2.8,reload
+EMIRATES JOURNAL OF FOOD AND AGRICULTURE,1.4,2025,,,EMIR J FOOD AGR,1.3,reload
+ENDOSCOPIC ULTRASOUND,5.0,2025,,,ENDOSC ULTRASOUND,4.7,reload
+ENVIRONMENTAL CHEMISTRY,1.9,2025,,,ENVIRON CHEM,1.8,reload
+ENVIRONMENT AND URBANIZATION,2.2,2025,,,ENVIRON URBAN,2.1,reload
+EPIDEMIOLOGIA E SERVICOS DE SAUDE,1.5,2025,,,EPIDEMIOL SERV SAUDE,1.1,reload
+EPILEPSY CURRENTS,4.9,2025,,,EPILEPSY CURR,4.6,reload
+EUROPEAN JOURNAL OF CANCER PREVENTION,2.6,2025,,,EUR J CANCER PREV,2.5,reload
+EUROPEAN JOURNAL OF CARDIO-THORACIC SURGERY,3.5,2025,,,EUR J CARDIO-THORAC,3.3,reload
+EUROPEAN JOURNAL OF HOSPITAL PHARMACY,1.6,2025,,,EUR J HOSP PHARM,1.5,reload
+EUROPEAN JOURNAL OF NEUROLOGY,4.4,2025,,,EUR J NEUROL,4.3,reload
+EUROPEAN JOURNAL OF POLITICS AND GENDER,2.7,2025,,,EUR J POLIT GENDER,2.5,reload
+EUROPEAN UROLOGY,29.7,2025,,,EUR UROL,29.1,reload
+EUROPEAN UROLOGY FOCUS,6.5,2025,,,EUR UROL FOCUS,6.3,reload
+EUROPEAN UROLOGY OPEN SCIENCE,4.4,2025,,,EUR UROL OPEN SCI,4.3,reload
+EVOLUTION PSYCHIATRIQUE,0.2,2025,,,EVOL PSYCHIATR,0.1,reload
+EXPERT SYSTEMS,3.3,2025,,,EXPERT SYST,3.4,reload
+FEMINIST REVIEW,2.3,2025,,,FEMINIST REV,1.6,reload
+FRONTIERS IN GASTROENTEROLOGY,1.3,2025,,,FRONT GASTROENTEROL,1.2,reload
+FRONTIERS IN NEUROIMAGING,2.6,2025,,,FRONT NEUROIMAGING,2.5,reload
+FRONTLINE GASTROENTEROLOGY,3.0,2025,,,FRONTLINE GASTROENTE,2.8,reload
+GIORNALE ITALIANO DI CARDIOLOGIA,6.3,2025,,,G ITAL CARDIOL,1.5,reload
+GABI JOURNAL-GENERICS AND BIOSIMILARS INITIATIVE JOURNAL,0.5,2025,,,GABI J,0.3,reload
+GASTROENTEROLOGY REPORT,4.4,2025,,,GASTROENTEROL REP,4,reload
+GENOME,2.0,2025,,,GENOME,1.9,reload
+GLOBAL DISCOURSE,1.2,2025,,,GLOB DISCOURSE,1.1,reload
+GYNECOLOGY AND MINIMALLY INVASIVE THERAPY-GMIT,2.2,2025,,,GYNECOL MINIM INVASI,2.1,reload
+HEART,4.5,2025,,,HEART,4.4,reload
+HEMASPHERE,11.4,2025,,,HEMASPHERE,11.3,reload
+HEPATOLOGY COMMUNICATIONS,6.2,2025,,,HEPATOL COMMUN,6,reload
+HLA,5.9,2025,,,HLA,5,reload
+HNO,1.1,2025,,,HNO,0.9,reload
+HUMAN RELATIONS,4.8,2025,,,HUM RELAT,4.6,reload
+IEEE AEROSPACE AND ELECTRONIC SYSTEMS MAGAZINE,4.9,2025,,,IEEE AERO EL SYS MAG,5.1,reload
+IEEE ANNALS OF THE HISTORY OF COMPUTING,1.2,2025,,,IEEE ANN HIST COMPUT,0.9,reload
+IEEE ANTENNAS AND PROPAGATION MAGAZINE,3.5,2025,,,IEEE ANTENN PROPAG M,3.6,reload
+IEEE CIRCUITS AND SYSTEMS MAGAZINE,7.7,2025,,,IEEE CIRC SYST MAG,5.6,reload
+IEEE COMMUNICATIONS MAGAZINE,8.4,2025,,,IEEE COMMUN MAG,8.3,reload
+IEEE COMPUTER GRAPHICS AND APPLICATIONS,2.2,2025,,,IEEE COMPUT GRAPH,2.1,reload
+IEEE COMPUTATIONAL INTELLIGENCE MAGAZINE,8.5,2025,,,IEEE COMPUT INTELL M,7.7,reload
+IEEE CONSUMER ELECTRONICS MAGAZINE,5.2,2025,,,IEEE CONSUM ELECTR M,5,reload
+IEEE CONTROL SYSTEMS MAGAZINE,12.2,2025,,,IEEE CONTR SYST MAG,6.9,reload
+IEEE ELECTRIFICATION MAGAZINE,3.0,2025,,,IEEE ELECTRIF MAG,2.9,reload
+IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE,17.1,2025,,,IEEE GEOSC REM SEN M,13.7,reload
+IEEE GEOSCIENCE AND REMOTE SENSING LETTERS,4.7,2025,,,IEEE GEOSCI REMOTE S,4.8,reload
+IEEE INDUSTRY APPLICATIONS MAGAZINE,1.1,2025,,,IEEE IND APPL MAG,0.9,reload
+IEEE INDUSTRIAL ELECTRONICS MAGAZINE,5.7,2025,,,IEEE IND ELECTRON M,3.3,reload
+IEEE INTERNET OF THINGS MAGAZINE,5.7,2025,,,IEEE INT THINGS MAG,5.8,reload
+IEEE INTELLIGENT TRANSPORTATION SYSTEMS MAGAZINE,6.0,2025,,,IEEE INTEL TRANSP SY,5.5,reload
+IEEE INTELLIGENT SYSTEMS,4.4,2025,,,IEEE INTELL SYST,4.5,reload
+IEEE INTERNET COMPUTING,3.4,2025,,,IEEE INTERNET COMPUT,3.3,reload
+IEEE MICRO,5.1,2025,,,IEEE MICRO,4.4,reload
+IEEE MICROWAVE MAGAZINE,3.9,2025,,,IEEE MICROW MAG,3,reload
+IEEE NANOTECHNOLOGY MAGAZINE,2.6,2025,,,IEEE NANOTECHNOL MAG,2.4,reload
+IEEE NETWORK,8.9,2025,,,IEEE NETWORK,8.8,reload
+IEEE POWER ELECTRONICS MAGAZINE,3.7,2025,,,IEEE POWER ELECTRON,2.6,reload
+IEEE POWER & ENERGY MAGAZINE,3.2,2025,,,IEEE POWER ENERGY M,2.9,reload
+IEEE PULSE,0.6,2025,,,IEEE PULSE,1.2,reload
+IEEE ROBOTICS & AUTOMATION MAGAZINE,10.2,2025,,,IEEE ROBOT AUTOM MAG,9.8,reload
+IEEE SIGNAL PROCESSING MAGAZINE,11.3,2025,,,IEEE SIGNAL PROC MAG,10.8,reload
+IEEE SOFTWARE,4.4,2025,,,IEEE SOFTWARE,4,reload
+IEEE SPECTRUM,1.9,2025,,,IEEE SPECTRUM,2.2,reload
+IEEE TECHNOLOGY AND SOCIETY MAGAZINE,3.4,2025,,,IEEE TECHNOL SOC MAG,2.8,reload
+IEEE VEHICULAR TECHNOLOGY MAGAZINE,11.3,2025,,,IEEE VEH TECHNOL MAG,8.5,reload
+IEEE WIRELESS COMMUNICATIONS,13.7,2025,,,IEEE WIREL COMMUN,13.4,reload
+ILR REVIEW,2.6,2025,,,ILR REV,2.3,reload
+INDIAN JOURNAL OF OPHTHALMOLOGY,2.3,2025,,,INDIAN J OPHTHALMOL,2.2,reload
+INFLAMMATORY BOWEL DISEASES,5.7,2025,,,INFLAMM BOWEL DIS,5.5,reload
+INNOVATIONS-TECHNOLOGY AND TECHNIQUES IN CARDIOTHORACIC AND VASCULAR SURGERY,2.0,2025,,,INNOVATIONS,1.7,reload
+INTERNATIONAL FORUM OF ALLERGY & RHINOLOGY,7.1,2025,,,INT FORUM ALLERGY RH,4.9,reload
+INTERNATIONAL JOURNAL OF GYNECOLOGY & OBSTETRICS,2.8,2025,,,INT J GYNECOL OBSTET,2.7,reload
+INTERNATIONAL JOURNAL OF HEALTHCARE MANAGEMENT,0.9,2025,,,INT J HEALTHCARE MAN,1,reload
+INTERNATIONAL JOURNAL OF HUMANITIES AND ARTS COMPUTING-A JOURNAL OF DIGITAL HUMANITIES,0.7,2025,,,INT J HUMANIT ARTS C,0.6,reload
+INTERNATIONAL JOURNAL OF RADIATION ONCOLOGY BIOLOGY PHYSICS,7.6,2025,,,INT J RADIAT ONCOL,7.4,reload
+INTERNATIONAL JOURNAL OF SEDIMENT RESEARCH,3.5,2025,,,INT J SEDIMENT RES,3.4,reload
+INTERNATIONAL JOURNAL OF UROLOGY,3.1,2025,,,INT J UROL,2.9,reload
+INTERNATIONAL WOUND JOURNAL,2.1,2025,,,INT WOUND J,2.2,reload
+INTENSIVE CARE MEDICINE,24.3,2025,,,INTENS CARE MED,22,reload
+INTERDISCIPLINARY CARDIOVASCULAR AND THORACIC SURGERY,1.8,2025,,,INTERDISC CARDIOV TH,1.4,reload
+INVESTIGACION ECONOMICA,0.6,2025,,,INVEST ECON-MEX,0.5,reload
+ISSUES IN SCIENCE AND TECHNOLOGY,1.3,2025,,,ISSUES SCI TECHNOL,1.4,reload
+IT PROFESSIONAL,2.3,2025,,,IT PROF,2.2,reload
+JOURNAL OF THE AMERICAN COLLEGE OF SURGEONS,3.5,2025,,,J AM COLL SURGEONS,3.2,reload
+JOURNAL OF THE AMERICAN SOCIETY OF NEPHROLOGY,9.9,2025,,,J AM SOC NEPHROL,9.7,reload
+JOURNAL OF BONE AND JOINT SURGERY-AMERICAN VOLUME,4.7,2025,,,J BONE JOINT SURG AM,4.5,reload
+JOURNAL OF BREAST IMAGING,1.8,2025,,,J BREAST IMAGING,1.7,reload
+JOURNAL OF CARDIAC FAILURE,10.0,2025,,,J CARD FAIL,9.9,reload
+JOURNAL OF CLINICAL PSYCHOPHARMACOLOGY,3.0,2025,,,J CLIN PSYCHOPHARM,2.9,reload
+JOURNAL OF CUTANEOUS MEDICINE AND SURGERY,3.8,2025,,,J CUTAN MED SURG,2.8,reload
+JOURNAL OF DERMATOLOGY,2.9,2025,,,J DERMATOL,2.3,reload
+JOURNAL OF DIABETES INVESTIGATION,3.7,2025,,,J DIABETES INVEST,3.6,reload
+JOURNAL OF DISPERSION SCIENCE AND TECHNOLOGY,2.1,2025,,,J DISPER SCI TECHNOL,2.2,reload
+JOURNAL DER DEUTSCHEN DERMATOLOGISCHEN GESELLSCHAFT,5.1,2025,,,J DTSCH DERMATOL GES,5,reload
+JOURNAL OF EMERGING TECHNOLOGIES IN ACCOUNTING,3.0,2025,,,J EMERG TECHNOL ACCO,3.2,reload
+JOURNAL OF EXPERIMENTAL BOTANY,6.7,2025,,,J EXP BOT,6.5,reload
+JOURNAL OF GENERAL AND FAMILY MEDICINE,1.2,2025,,,J GEN FAM MED,1.3,reload
+JOURNAL OF GUIDANCE CONTROL AND DYNAMICS,3.3,2025,,,J GUID CONTROL DYNAM,3.4,reload
+JOURNAL OF HEALTH ORGANIZATION AND MANAGEMENT,2.3,2025,,,J HEALTH ORGAN MANAG,2.4,reload
+JOURNAL OF HOSPITAL MEDICINE,2.0,2025,,,J HOSP MED,1.8,reload
+JOURNAL OF HYPERTENSION,5.7,2025,,,J HYPERTENS,5.6,reload
+JOURNAL OF INFUSION NURSING,4.6,2025,,,J INFUS NURS,4.5,reload
+JOURNAL OF INTEGRATED DESIGN & PROCESS SCIENCE,1.1,2025,,,J INTEGR DES PROCESS,1,reload
+JOURNAL OF THE KOREAN SOCIETY OF MATHEMATICAL EDUCATION SERIES B-THEORETICAL MATHEMATICS AND PEDAGOGICAL MATHEMATICS,0.2,2025,,,J KOR SOC MATH EDU S,,reload
+JOURNAL OF MANAGEMENT,10.1,2025,,,J MANAGE,10,reload
+JOURNAL OF MEDICAL ETHICS,4.5,2025,,,J MED ETHICS,4.4,reload
+JOURNAL OF MEDICAL RADIATION SCIENCES,2.2,2025,,,J MED RADIAT SCI,2.1,reload
+JOURNAL OF MIDWIFERY & WOMENS HEALTH,3.0,2025,,,J MIDWIFERY WOM HEAL,2.8,reload
+JOURNAL OF NEPHROLOGY,3.0,2025,,,J NEPHROL,2.6,reload
+JOURNAL OF NEUROINTERVENTIONAL SURGERY,4.5,2025,,,J NEUROINTERV SURG,4.4,reload
+JOURNAL OF NEURO-OPHTHALMOLOGY,2.3,2025,,,J NEURO-OPHTHALMOL,2.1,reload
+JOURNAL OF NUCLEAR FUEL CYCLE AND WASTE TECHNOLOGY,0.9,2025,,,J NUCL FUEL CYCLE WA,1,reload
+JOURNAL OF ORTHODONTICS,2.0,2025,,,J ORTHOD,1.8,reload
+JOURNAL OF PEDIATRIC GASTROENTEROLOGY AND NUTRITION,3.3,2025,,,J PEDIATR GASTR NUTR,3.1,reload
+JOURNAL OF PLANT PATHOLOGY,2.5,2025,,,J PLANT PATHOL,2.1,reload
+JOURNAL OF POLICY ANALYSIS AND MANAGEMENT,3.1,2025,,,J POLICY ANAL MANAG,2.8,reload
+JOURNAL OF PSYCHIATRIC PRACTICE,1.7,2025,,,J PSYCHIATR PRACT,1.1,reload
+JOURNAL OF PUBLIC AFFAIRS EDUCATION,2.1,2025,,,J PUBLIC AFF EDUC,2,reload
+JOURNAL OF THE ROYAL STATISTICAL SOCIETY SERIES B-STATISTICAL METHODOLOGY,4.0,2025,,,J R STAT SOC B,3.8,reload
+JOURNAL OF THE ROYAL SOCIETY OF MEDICINE,12.2,2025,,,J ROY SOC MED,5.9,reload
+JOURNAL OF SHOULDER AND ELBOW SURGERY,3.3,2025,,,J SHOULDER ELB SURG,3.4,reload
+JOURNAL OF SOIL AND WATER CONSERVATION,3.4,2025,,,J SOIL WATER CONSERV,3.1,reload
+JOURNAL OF TESTING AND EVALUATION,1.2,2025,,,J TEST EVAL,1.3,reload
+JOURNAL OF TRANSPORT AND LAND USE,2.4,2025,,,J TRANSP LAND USE,2.3,reload
+JOURNAL OF TRAUMA AND ACUTE CARE SURGERY,4.0,2025,,,J TRAUMA ACUTE CARE,3.9,reload
+JOURNAL OF TRAVEL MEDICINE,10.7,2025,,,J TRAVEL MED,5.5,reload
+JOURNAL OF UROLOGY,10.6,2025,,,J UROLOGY,9.7,reload
+JOURNAL OF VISCERAL SURGERY,2.6,2025,,,J VISC SURG,2.3,reload
+JOURNAL OF WEB LIBRARIANSHIP,3.2,2025,,,J WEB LIBRARIANSH,3.1,reload
+JOURNAL OF WOUND OSTOMY AND CONTINENCE NURSING,1.6,2025,,,J WOUND OSTOMY CONT,1.4,reload
+JAAPA-JOURNAL OF THE AMERICAN ACADEMY OF PHYSICIAN ASSISTANTS,1.0,2025,,,JAAPA-J AM ACAD PHYS,0.9,reload
+JOURNAL OF THE AMERICAN COLLEGE OF EMERGENCY PHYSICIANS OPEN,2.2,2025,,,JACEP OPEN,1.8,reload
+JARQ-JAPAN AGRICULTURAL RESEARCH QUARTERLY,0.4,2025,,,JARQ-JPN AGR RES Q,0.5,reload
+JAVMA-JOURNAL OF THE AMERICAN VETERINARY MEDICAL ASSOCIATION,2.4,2025,,,JAVMA-J AM VET MED A,2.3,reload
+JCO PRECISION ONCOLOGY,5.3,2025,,,JCO PRECIS ONCOL,4.7,reload
+JNCI CANCER SPECTRUM,4.7,2025,,,JNCI CANCER SPECT,4.8,reload
+JNCI-JOURNAL OF THE NATIONAL CANCER INSTITUTE,7.8,2025,,,JNCI-J NATL CANCER I,7.7,reload
+JOGNN-JOURNAL OF OBSTETRIC GYNECOLOGIC AND NEONATAL NURSING,2.5,2025,,,JOGNN-J OBST GYN NEO,2.1,reload
+JPAD-JOURNAL OF PREVENTION OF ALZHEIMERS DISEASE,6.8,2025,,,JPAD-J PREV ALZHEIM,6.7,reload
+JURIDICAL TRIBUNE-REVIEW OF COMPARATIVE AND INTERNATIONAL LAW,0.8,2025,,,JURID TRIB-REV COMP,1.4,reload
+LANCET CHILD & ADOLESCENT HEALTH,13.6,2025,,,LANCET CHILD ADOLESC,13.4,reload
+LANCET REGIONAL HEALTH-EUROPE,15.8,2025,,,LANCET REG HEALTH-EU,15.7,reload
+LANDSCAPE AND URBAN PLANNING,11.5,2025,,,LANDSCAPE URBAN PLAN,11.4,reload
+LC. REVUE DE RECHERCHES SUR LE CORBUSIER,0.2,2025,,,LC-REV RECH CORBUSIE,0,reload
+LIVER TRANSPLANTATION,4.5,2025,,,LIVER TRANSPLANT,3.8,reload
+LUPUS SCIENCE & MEDICINE,4.3,2025,,,LUPUS SCI MED,4.2,reload
+MCN-THE AMERICAN JOURNAL OF MATERNAL-CHILD NURSING,2.0,2025,,,MCN-AM J MATERN-CHIL,1.9,reload
+MEDICAL JOURNAL OF AUSTRALIA,7.0,2025,,,MED J AUSTRALIA,6.8,reload
+MOLECULAR BIOTECHNOLOGY,3.3,2025,,,MOL BIOTECHNOL,3.2,reload
+MOLECULAR THERAPY ONCOLOGY,5.2,2025,,,MOL THER ONCOL,8.5,reload
+MULTIPLE SCLEROSIS JOURNAL,4.4,2025,,,MULT SCLER J,4.1,reload
+MUSIC EDUCATORS JOURNAL,0.6,2025,,,MUSIC EDUCATORS J,0.5,reload
+NATURE HUMAN BEHAVIOUR,18.8,2025,,,NAT HUM BEHAV,17.5,reload
+NATURE SYNTHESIS,22.7,2025,,,NAT SYNTH,22.6,reload
+NEUROLOGY-CLINICAL PRACTICE,4.2,2025,,,NEUROL-CLIN PRACT,3.7,reload
+NEUROLOGY-GENETICS,4.9,2025,,,NEUROL-GENET,3.3,reload
+NEUROLOGY-NEUROIMMUNOLOGY & NEUROINFLAMMATION,9.6,2025,,,NEUROL-NEUROIMMUNOL,8,reload
+NEUROSURGERY,3.9,2025,,,NEUROSURGERY,3.8,reload
+NOTFALL & RETTUNGSMEDIZIN,1.0,2025,,,NOTFALL RETTUNGSMED,0.9,reload
+NURSE EDUCATOR,3.6,2025,,,NURS EDUC,2.8,reload
+NURSING FOR WOMENS HEALTH,1.2,2025,,,NURS WOMENS HEALTH,1,reload
+OBSTETRICS AND GYNECOLOGY,5.2,2025,,,OBSTET GYNECOL,5.1,reload
+OPEN PRAXIS,4.8,2025,,,OPEN PRAX,5,reload
+OPERATIVE NEUROSURGERY,2.0,2025,,,OPER NEUROSURG,1.6,reload
+OPHTHALMOLOGIE,0.7,2025,,,OPHTHALMOLOGIE,0.6,reload
+ORGANIC LETTERS,4.8,2025,,,ORG LETT,4.7,reload
+PROCEEDINGS OF THE AMERICAN MATHEMATICAL SOCIETY SERIES B,1.2,2025,,,P AM MATH SOC SER B,1.1,reload
+PROCEEDINGS OF THE ROYAL SOCIETY B-BIOLOGICAL SCIENCES,3.7,2025,,,P ROY SOC B-BIOL SCI,3.6,reload
+PAIN,6.0,2025,,,PAIN,5.8,reload
+PAIN REPORTS,4.4,2025,,,PAIN REP,4.3,reload
+PEDAGOGY IN HEALTH PROMOTION,1.4,2025,,,PEDAGOGY HEAL PROMOT,1.3,reload
+PEDIATRIC CRITICAL CARE MEDICINE,5.0,2025,,,PEDIATR CRIT CARE ME,4.9,reload
+PEDIATRIC INVESTIGATION,2.1,2025,,,PEDIATR INVEST,2,reload
+PHARMACOECONOMICS,4.8,2025,,,PHARMACOECONOMICS,4.7,reload
+PLASTIC AND RECONSTRUCTIVE SURGERY,3.8,2025,,,PLAST RECONSTR SURG,3.6,reload
+PLOS COMPUTATIONAL BIOLOGY,3.6,2025,,,PLOS COMPUT BIOL,3.7,reload
+POLISH HEART JOURNAL-KARDIOLOGIA POLSKA,4.4,2025,,,POLISH HEART J,7.4,reload
+POPULATION AND DEVELOPMENT REVIEW,4.5,2025,,,POPUL DEV REV,4,reload
+POSTGRADUATE MEDICAL JOURNAL,3.7,2025,,,POSTGRAD MED J,3.6,reload
+PRACTICAL NEUROLOGY,3.0,2025,,,PRACT NEUROL,2.5,reload
+PREHOSPITAL AND DISASTER MEDICINE,4.2,2025,,,PREHOSP DISASTER MED,4.1,reload
+PROFESSIONAL PSYCHOLOGY-RESEARCH AND PRACTICE,2.0,2025,,,PROF PSYCHOL-RES PR,1.8,reload
+PSYCHOLOGISCHE RUNDSCHAU,1.4,2025,,,PSYCHOL RUNDSCH,1.3,reload
+PSYCHOSOMATIC MEDICINE,2.9,2025,,,PSYCHOSOM MED,2.8,reload
+PUBLIC BUDGETING AND FINANCE,0.8,2025,,,PUBLIC BUDG FINANC,0.7,reload
+RECORDS OF NATURAL PRODUCTS,1.5,2025,,,REC NAT PROD,1.4,reload
+RELIGIOUS STUDIES REVIEW,0.3,2025,,,RELIG STUD REV,0.1,reload
+REVISTA LATINO-AMERICANA DE ENFERMAGEM,2.0,2025,,,REV LAT-AM ENFERM,0.9,reload
+SEIZURE-EUROPEAN JOURNAL OF EPILEPSY,2.9,2025,,,SEIZURE-EUR J EPILEP,3.1,reload
+SINGAPORE MEDICAL JOURNAL,3.3,2025,,,SINGAP MED J,2.7,reload
+SMALL,11.9,2025,,,SMALL,11.8,reload
+SOCIAL FORCES,2.7,2025,,,SOC FORCES,2.6,reload
+SOFT ROBOTICS,5.6,2025,,,SOFT ROBOT,5.5,reload
+SOUTHEASTERN EUROPE,0.6,2025,,,SOUTHEAST EUR,0.5,reload
+STUDIES IN CONSERVATION,1.0,2025,,,STUD CONSERV,0.9,reload
+TECHNOLOGY-ARCHITECTURE + DESIGN,0.9,2025,,,TECHNOL ARCHIT DES,0.6,reload
+TOBACCO CONTROL,3.5,2025,,,TOB CONTROL,3.3,reload
+TRANSPLANTATION,5.1,2025,,,TRANSPLANTATION,4.9,reload
+TRAUMA SURGERY & ACUTE CARE OPEN,2.6,2025,,,TRAUMA SURG ACUTE CA,2.5,reload
+TURKISH LIBRARIANSHIP,0.6,2025,,,TURK LIBRARIANSH,0.5,reload
+ULTRASOUND IN OBSTETRICS & GYNECOLOGY,5.8,2025,,,ULTRASOUND OBST GYN,5.3,reload
+UNITED EUROPEAN GASTROENTEROLOGY JOURNAL,6.7,2025,,,UNITED EUR GASTROENT,6.4,reload
+UROLOGY PRACTICE,1.7,2025,,,UROL PRACT,1.6,reload
+UROLOGIE,0.5,2025,,,UROLOGIE,0.4,reload
+VASCULAR MEDICINE,3.1,2025,,,VASC MED,2.7,reload
+VETERINARY PATHOLOGY,2.4,2025,,,VET PATHOL,2.3,reload
+VETERINARY RECORD,2.8,2025,,,VET REC,0.9,reload
+WASTE MANAGEMENT,7.2,2025,,,WASTE MANAGE,7.3,reload
+WASTE MANAGEMENT BULLETIN,7.6,2025,,,WASTE MANAGE B,7.4,reload
+WEATHER,2.2,2025,,,WEATHER,2,reload
+WORLD JOURNAL OF PEDIATRIC SURGERY,2.2,2025,,,WORLD J PEDIATR SURG,2.1,reload
+ZEITSCHRIFT FUR RHEUMATOLOGIE,1.3,2025,,,Z RHEUMATOL,1.2,reload
+ZFW-ADVANCES IN ECONOMIC GEOGRAPHY,3.8,2025,,,ZFW-ADV ECON GEOGR,3.7,reload
+ACM Transactions on Architecture and Code Optimization,2.6,2025,,,ACM T ARCHIT CODE OP,,provisional
+Acta Biologica Cracoviensia Series Botanica,1.1,2025,,,ACTA BIOL CRACOV BOT,,provisional
+Acta Musicologica,0.7,2025,,,ACTA MUSICOLOGICA,,provisional
+Advanced Materials & Processes,0.3,2025,,,ADV MATER PROCESS,,provisional
+American Literary Realism,0.1,2025,,,AM LIT REALISM,,provisional
+Australasian Review of African Studies,0.1,2025,,,AUSTRALAS REV AFR ST,,provisional
+Cambridge Journal of Mathematics,4.5,2025,,,CAMB J MATH,,provisional
+Castilla-Estudios de Literatura,0.1,2025,,,CASTILLA,,provisional
+Ciencia Unemi,0.5,2025,,,CIENC UNEMI,,provisional
+Civil Engineering,1.6,2025,,,CIVIL ENG,,provisional
+Clio-a Journal of Literature History and the Philosophy of History,0.8,2025,,,CLIO,,provisional
+Configurations,0.5,2025,,,CONFIGURATIONS,,provisional
+Criminal Law Journal,0.4,2025,,,CRIM LAW J,,provisional
+Discourse-Journal for Theoretical Studies in Media and Culture,0.1,2025,,,DISCOURSE-J THEOR ST,,provisional
+Economics of Peace and Security Journal,0.9,2025,,,ECON PEACE SECUR J,,provisional
+Ekphrasis-Images Cinema Theory Media,0.1,2025,,,EKPRASIS,,provisional
+Feminist Studies,1.1,2025,,,FEMINIST STUD,,provisional
+Frontiers of Information Technology & Electronic Engineering,3.3,2025,,,FRONT INFORM TECH EL,,provisional
+Frontiers of Medicine,4.1,2025,,,FRONT MED-PRC,,provisional
+Fundamenta Informaticae,0.9,2025,,,FUND INFORM,,provisional
+Geoadria,0.9,2025,,,GEOADRIA,,provisional
+Geochemical Transactions,3.4,2025,,,GEOCHEM T,,provisional
+Heliyon,4.3,2025,,,HELIYON,,provisional
+Horizonte-Revista de Estudos de Teologia e Ciencias da Religiao,0.3,2025,,,HORIZONTE,,provisional
+Human-Wildlife Interactions,0.8,2025,,,HUM-WILDL INTERACT,,provisional
+International Journal of Group Theory,0.4,2025,,,INT J GROUP THEOR,,provisional
+International Journal of Prison Health,1.6,2025,,,INT J PRISON HEALTH,,provisional
+International Journal of the Sociology of Language,0.8,2025,,,INT J SOCIOL LANG,,provisional
+Israel Exploration Journal,0.2,2025,,,ISRAEL EXPLOR J,,provisional
+Journal of the American Animal Hospital Association,1.5,2025,,,J AM ANIM HOSP ASSOC,,provisional
+Journal of Buddhist Philosophy,0.2,2025,,,J BUDDH PHILOS,,provisional
+Journal of Child & Adolescent Substance Abuse,2.0,2025,,,J CHILD ADOLESC SUBS,,provisional
+Journal of the Copyright Society of the USA,0.5,2025,,,J COPYRIGHT SOC USA,,provisional
+Journal of Current Ophthalmology,0.7,2025,,,J CURR OPHTHALMOL,,provisional
+Journal of Engineering Science and Technology,0.4,2025,,,J ENG SCI TECHNOL,,provisional
+Journal of the European Academy of Dermatology and Venereology,9.2,2025,,,J EUR ACAD DERMATOL,,provisional
+Journal of Financial Market Infrastructures,0.2,2025,,,J FINANC MARK INFRAS,,provisional
+Journal of Information Policy,1.4,2025,,,J INFORM POLICY,,provisional
+Journal of Integer Sequences,0.4,2025,,,J INTEGER SEQ,,provisional
+Journal of Lusophone Studies,0.1,2025,,,J LUSOPHONE STUD,,provisional
+Journal of Mathematical Analysis,0.7,2025,,,J MATH ANAL,,provisional
+Journal of Micro and Nano-Manufacturing,1.4,2025,,,J MICRO NANO-MANUF,,provisional
+Journal of Neurophysiology,2.3,2025,,,J NEUROPHYSIOL,,provisional
+Journal of New Generation Sciences,0.4,2025,,,J NEW GENER SCI,,provisional
+Journal of Orthoptera Research,1.2,2025,,,J ORTHOPTERA RES,,provisional
+Journal of Pediatric Emergency and Intensive Care Medicine,0.3,2025,,,J PEDIAT EMERG INTEN,,provisional
+Journal of Pediatric and Neonatal Individualized Medicine,0.3,2025,,,J PEDIATR NEONATAL I,,provisional
+Journal of Presbyterian History,0.1,2025,,,J PRESBYTERIAN HIST,,provisional
+Journal of Prevention & Intervention in the Community,1.2,2025,,,J PREV INTERV COMMUN,,provisional
+Journal of Project Management,1.0,2025,,,J PROJ MANAGE,,provisional
+Journal of Radiology Case Reports,0.2,2025,,,J RADIOL CASE REP,,provisional
+Journal for Semitics,0.1,2025,,,J SEMIT,,provisional
+Journal of Slavic Linguistics,0.3,2025,,,J SLAV LINGUIST,,provisional
+Journal of Social and Political Psychology,2.0,2025,,,J SOC POLIT PSYCHOL,,provisional
+Jewish Quarterly Review,0.3,2025,,,JEWISH QUART REV,,provisional
+Korean Journal of Remote Sensing,0.7,2025,,,KOREAN J REMOTE SENS,,provisional
+Kyushu Journal of Mathematics,0.1,2025,,,KYUSHU J MATH,,provisional
+Laboratory Animals,1.3,2025,,,LAB ANIM-UK,,provisional
+Legacy,0.2,2025,,,LEGACY,,provisional
+Logos-Journal of the World Publishing Community,0.3,2025,,,LOGOS J WORLD PUBL C,,provisional
+Lumen-Eighteenth-Century Studies-d Etude du Dix-Huitieme,0.1,2025,,,LUMEN,,provisional
+Magallanica-Revista de Historia Moderna,0.1,2025,,,MAGALLANICA,,provisional
+Marine and Petroleum Geology,3.7,2025,,,MAR PETROL GEOL,,provisional
+Muenster Journal of Mathematics,0.4,2025,,,MUENSTER J MATH,,provisional
+Neotropical Biodiversity,0.4,2025,,,NEOTROP BIODIVERS,,provisional
+Physical Chemistry Research,1.8,2025,,,PHYS CHEM RES,,provisional
+Physics World,0.2,2025,,,PHYS WORLD,,provisional
+Projections-the Journal For Movies and Mind,0.2,2025,,,PROJECTIONS,,provisional
+Punk & Post-Punk,0.4,2025,,,PUNK POST PUNK,,provisional
+Qed-a Journal In GLBTQ Worldmaking,0.1,2025,,,QED-J GLBTQ WORLDMAK,,provisional
+Radovi-Zavoda za Hrvatsku Povijest,0.1,2025,,,RADOVI-ZAVODA HRVATS,,provisional
+Rangeland Journal,2.3,2025,,,RANGELAND J,,provisional
+Reflexion Politica,0.4,2025,,,REFLEX POLITICA,,provisional
+Religion and American Culture-a Journal of Interpretation,0.5,2025,,,RELIG AM CULT,,provisional
+Res Philosophica,0.3,2025,,,RES PHILOS,,provisional
+Review of Business,0.4,2025,,,REV BUS,,provisional
+South African Archaeological Bulletin,0.4,2025,,,S AFR ARCHAEOL BULL,,provisional
+South African Journal of Bioethics and Law,1.0,2025,,,S AFR J BIOETH LAW,,provisional
+Southeast Asian Journal of Tropical Medicine and Public Health,0.1,2025,,,SE ASIAN J TROP MED,,provisional
+Sederi,0.1,2025,,,SEDERI,,provisional
+Sic-a Journal of Literature Culture and Literary Translation,0.1,2025,,,SIC,,provisional
+Tulsa Studies in Womens Literature,0.2,2025,,,TULSA STUD WOMEN LIT,,provisional
+Turkish Journal of Immunology,0.5,2025,,,TURK J IMMUNOL,,provisional
+Ursus,1.3,2025,,,URSUS,,provisional
+Visual Cognition,1.1,2025,,,VIS COGN,,provisional
+Yakut Medical Journal,0.1,2025,,,YAKUT MED J,,provisional
+Yearbook for Traditional Music,0.1,2025,,,YEARB TRADIT MUSIC,,provisional
+Zeitschrift fur Katalanistik,0.1,2025,,,Z KATALAN,,provisional
+Zeitschrift fur Padagogik,0.2,2025,,,Z PADAGOGIK,,provisional
