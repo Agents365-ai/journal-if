@@ -4,7 +4,6 @@
 Sources (in priority order):
 1. Local CSV cache (curated dataset, bundled; official 2025 JIFs from JCR 2026 where known)
 2. OpenAlex API fallback (its published 2-year mean citedness, an approximate IF)
-3. Per-query cache for web lookups (avoids repeat API calls)
 
 Run `journal_if --help` for usage and `journal_if schema` for the full machine-readable
 command contract. Stdout is stable JSON when not attached to a TTY.
@@ -20,9 +19,9 @@ import os
 import re
 import sys
 import time
+from http.client import HTTPException
 from pathlib import Path
 from typing import Any
-from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
@@ -30,8 +29,8 @@ from urllib.request import Request, urlopen
 # Constants
 # ---------------------------------------------------------------------------
 
-CLI_VERSION = "1.1.1"
-SCHEMA_VERSION = "1.1.0"
+CLI_VERSION = "1.1.2"
+SCHEMA_VERSION = "1.2.0"
 
 # Exit codes
 EXIT_OK = 0
@@ -44,7 +43,9 @@ _OPENALEX_GAP = 0.11
 
 _last_openalex_time = 0.0
 
-CACHE_DIR = Path(__file__).parent / "cache"
+CACHE_DIR = Path(
+    os.environ.get("JOURNALIF_CACHE_DIR", "").strip() or Path(__file__).parent / "cache"
+).expanduser()
 DATA_DIR = Path(__file__).parent / "data"
 BUNDLED_CSV = DATA_DIR / "journals_if.csv"
 
@@ -60,19 +61,28 @@ STATUS_NOTES = {
     "legacy": "Older JIF, not updated for JCR 2026; check JCR for the 2025 value",
 }
 
+# Common names that neither the title nor the JCR abbreviation covers (normalized)
+ALIASES = {
+    "nejm": "new england journal of medicine",
+    "pnas": "proceedings of the national academy of sciences",
+    "proceedings of the national academy of sciences of the united states of america": "proceedings of the national academy of sciences",
+    "proc natl acad sci u s a": "proceedings of the national academy of sciences",
+    "proc natl acad sci usa": "proceedings of the national academy of sciences",
+    "jco": "journal of clinical oncology",
+    "jci": "journal of clinical investigation",
+    "jem": "journal of experimental medicine",
+    "jbc": "journal of biological chemistry",
+}
+
+# Network failures and malformed responses; URLError and TimeoutError are OSErrors
+_FETCH_ERRORS = (OSError, HTTPException, ValueError)
+
 _quiet = False
 
 
 # ---------------------------------------------------------------------------
 # Cache
 # ---------------------------------------------------------------------------
-
-
-def _resolve_cache_dir() -> Path:
-    env = os.environ.get("JOURNALIF_CACHE_DIR", "").strip()
-    if env:
-        return Path(env).expanduser()
-    return CACHE_DIR
 
 
 def update_cache() -> list[dict]:
@@ -85,7 +95,7 @@ def update_cache() -> list[dict]:
             print(f"  Downloading {fname}...", file=sys.stderr)
         try:
             _fetch(url, timeout=30, dest=CACHE_DIR / fname)
-        except (HTTPError, URLError, TimeoutError) as e:
+        except _FETCH_ERRORS as e:
             errors.append({"source": url, "error": str(e)})
     return errors
 
@@ -113,6 +123,7 @@ def _csv_rows(path: Path) -> list[dict]:
                 "issn": r.get("issn", "").strip() or None,
                 "abbrev": (r.get("abbrev") or "").strip() or None,
                 "june_jif": (r.get("june_jif") or "").strip() or None,
+                "status": (r.get("status") or "").strip() or None,
                 "note": STATUS_NOTES.get((r.get("status") or "").strip()),
             }
         )
@@ -122,15 +133,15 @@ def _csv_rows(path: Path) -> list[dict]:
 def load_cache() -> dict[str, dict]:
     """Load bundled + downloaded CSVs into a lookup dict keyed by normalized name.
 
-    When both files hold a journal, the newer data year wins; ties go to the bundled CSV.
+    When both files hold a journal, the newer data year wins; ties go to the file
+    written last, so `cache update` can deliver a correction within the same year.
     """
     index: dict[str, dict] = {}
-    for p in [BUNDLED_CSV, CACHE_DIR / "journals_if.csv"]:
-        if not p.exists():
-            continue
+    paths = [p for p in (BUNDLED_CSV, CACHE_DIR / "journals_if.csv") if p.exists()]
+    for p in sorted(paths, key=lambda p: p.stat().st_mtime):
         for row in _csv_rows(p):
             key = _normalize(row["name"])
-            if key not in index or (row["year"] or "") > (index[key]["year"] or ""):
+            if key not in index or (row["year"] or "") >= (index[key]["year"] or ""):
                 index[key] = row
     return index
 
@@ -203,14 +214,31 @@ def _fetch_json(url: str, timeout: int = 15) -> Any:
 # ---------------------------------------------------------------------------
 
 
-def _lookup_openalex(name: str) -> dict | None:
+def _pick_openalex(name: str, results: list[dict]) -> dict | None:
+    """The result whose title is the query; else the only one with it as another title."""
+    key = _normalize(name)
+    for r in results:
+        if _normalize(r.get("display_name") or "") == key:
+            return r
+    matches = []
+    for r in results:
+        others = [r.get("abbreviated_title") or "", *(r.get("alternate_titles") or [])]
+        if key in map(_normalize, others) or _is_abbreviation(
+            key, _normalize(r.get("display_name") or "")
+        ):
+            matches.append(r)
+    return matches[0] if len(matches) == 1 else None
+
+
+def _lookup_openalex(name: str) -> dict:
     """Read an approximate 2-year IF from the OpenAlex Source API.
 
     OpenAlex doesn't provide the JCR IF. It publishes `2yr_mean_citedness`: citations
     in the previous year to works from the two years before it, per work. It
     can be far below the JIF (Nature: 21.8 against 56.1 on 2026-12-24).
 
-    Returns None on definitive miss, raises UpstreamUnavailable on transient failure.
+    If the matched journal is in the local cache, returns that row: a JIF is better.
+    Raises NotFound when no title matches, UpstreamUnavailable on transient failure.
     """
     global _last_openalex_time
     elapsed = time.time() - _last_openalex_time
@@ -218,27 +246,24 @@ def _lookup_openalex(name: str) -> dict | None:
         time.sleep(_OPENALEX_GAP - elapsed)
 
     encoded = quote(name)
-    url = f"https://api.openalex.org/sources?search={encoded}&per_page=3"
+    url = f"https://api.openalex.org/sources?search={encoded}&per_page=10"
     try:
         _last_openalex_time = time.time()
         data = _fetch_json(url)
-    except (HTTPError, URLError, TimeoutError) as e:
+    except _FETCH_ERRORS as e:
         raise UpstreamUnavailable([{"source": "OpenAlex", "error": str(e)}]) from e
 
-    results = data.get("results", [])
-    if not results:
-        return None
-
-    # Pick the best match: prefer exact display_name match, then first result
-    best = None
-    nl = name.lower().strip()
-    for r in results:
-        dn = (r.get("display_name") or "").lower().strip()
-        if dn == nl:
-            best = r
-            break
+    results = data.get("results") or []
+    best = _pick_openalex(name, results)
     if best is None:
-        best = results[0]
+        raise NotFound([r["display_name"] for r in results if r.get("display_name")])
+
+    issns = {best.get("issn_l"), *(best.get("issn") or [])} - {None}
+    row = _find_local(best.get("display_name") or "") or next(
+        (r for r in _get_cache().values() if r["issn"] in issns), None
+    )
+    if row:
+        return {**row, "source": "local cache (matched through OpenAlex)", "query": name}
 
     citedness = (best.get("summary_stats") or {}).get("2yr_mean_citedness")
     approx_if = round(citedness, 3) if citedness is not None else None
@@ -260,24 +285,24 @@ class UpstreamUnavailable(Exception):
         super().__init__("; ".join(f"{s['source']}: {s['error']}" for s in sources))
 
 
+class NotFound(Exception):
+    def __init__(self, suggestions: list[str]):
+        self.suggestions = suggestions
+        super().__init__("no journal matched")
+
+
 # ---------------------------------------------------------------------------
 # Lookup
 # ---------------------------------------------------------------------------
 
 
-def lookup_journal(name: str, allow_web: bool = True) -> dict | None:
-    """Look up IF for a journal. Cascade: local cache -> OpenAlex.
-
-    Returns None only when all sources gave a definitive miss.
-    Raises UpstreamUnavailable when upstream failed transiently with no cache hit.
-    """
+def _find_local(name: str) -> dict | None:
+    """Find the cached row for a title, known alias, or abbreviation."""
     cache = _get_cache()
     key = _normalize(name)
+    key = ALIASES.get(key, key)
     if key in cache:
-        result = dict(cache[key])
-        result["source"] = "local cache"
-        result["query"] = name
-        return result
+        return {**cache[key], "source": "local cache"}
 
     # Only accept a match that covers the whole title. A looser substring match
     # answers "American Heart Journal" with the JIF of "Heart".
@@ -285,27 +310,31 @@ def lookup_journal(name: str, allow_web: bool = True) -> dict | None:
     if not matches:
         matches = [r for k, r in cache.items() if _is_abbreviation(key, k)]
     if len(matches) == 1:
-        result = dict(matches[0])
-        result["source"] = "local cache (abbreviation)"
-        result["query"] = name
-        return result
-
-    if not allow_web:
-        return None
-
-    try:
-        oa = _lookup_openalex(name)
-    except UpstreamUnavailable:
-        raise
-
-    if oa:
-        return oa
-
+        return {**matches[0], "source": "local cache (abbreviation)"}
     return None
 
 
+def lookup_journal(name: str, allow_web: bool = True) -> dict:
+    """Look up IF for a journal. Cascade: local cache -> OpenAlex.
+
+    Raises NotFound when all sources gave a definitive miss, and
+    UpstreamUnavailable when upstream failed transiently with no cache hit.
+    """
+    row = _find_local(name)
+    if row:
+        return {**row, "query": name}
+
+    local = [r["name"] for r in fuzzy_search(name)[:5]]
+    if not allow_web:
+        raise NotFound(local)
+    try:
+        return _lookup_openalex(name)
+    except NotFound as e:
+        raise NotFound(list(dict.fromkeys(local + e.suggestions))[:5]) from None
+
+
 def fuzzy_search(query: str) -> list[dict]:
-    """Search local cache for matching journals."""
+    """Journals whose title contains every query word; used for suggestions."""
     cache = _get_cache()
     nq = _normalize(query)
     terms = nq.split()
@@ -323,12 +352,26 @@ def fuzzy_search(query: str) -> list[dict]:
     return results
 
 
+def search_journals(query: str) -> list[dict]:
+    """Journals with every query word in the title or category: exact title, then by IF."""
+    nq = _normalize(query)
+    results = [
+        {**row, "source": "local cache"}
+        for key, row in _get_cache().items()
+        if all(t in f"{key} {_normalize(row['category'] or '')}" for t in nq.split())
+    ]
+    results.sort(
+        key=lambda r: (_normalize(r["name"]) != nq, -(r["impact_factor"] or 0))
+    )
+    return results
+
+
 # ---------------------------------------------------------------------------
 # Batch
 # ---------------------------------------------------------------------------
 
 
-def batch_lookup(filepath: str) -> dict:
+def batch_lookup(filepath: str, allow_web: bool = True) -> dict:
     path = Path(filepath)
     lines = path.read_text(encoding="utf-8").strip().splitlines()
     succeeded = []
@@ -338,33 +381,23 @@ def batch_lookup(filepath: str) -> dict:
         if not q or q.startswith("#"):
             continue
         try:
-            result = lookup_journal(q)
+            succeeded.append(lookup_journal(q, allow_web=allow_web))
         except UpstreamUnavailable as e:
-            failed.append(
-                {
-                    "query": q,
-                    "error": {
-                        "code": "upstream_unavailable",
-                        "message": f"Upstream failed for '{q}'",
-                        "retryable": True,
-                        "sources": e.sources,
-                    },
-                }
-            )
-            continue
-        if result:
-            succeeded.append(result)
-        else:
-            failed.append(
-                {
-                    "query": q,
-                    "error": {
-                        "code": "not_found",
-                        "message": f"No IF data found for '{q}'",
-                        "retryable": False,
-                    },
-                }
-            )
+            error = {
+                "code": "upstream_unavailable",
+                "message": f"Upstream failed for '{q}'",
+                "retryable": True,
+                "sources": e.sources,
+            }
+            failed.append({"query": q, "error": error})
+        except NotFound as e:
+            error = {
+                "code": "not_found",
+                "message": f"No IF data found for '{q}'",
+                "retryable": False,
+                "suggestions": e.suggestions,
+            }
+            failed.append({"query": q, "error": error})
     return {"succeeded": succeeded, "failed": failed}
 
 
@@ -464,7 +497,7 @@ SCHEMA: dict[str, Any] = {
             ],
         },
         "search": {
-            "summary": "Fuzzy-search the local cache",
+            "summary": "Search titles and categories in the local cache, highest IF first",
             "mutates": "read",
             "params": [
                 {
@@ -481,7 +514,7 @@ SCHEMA: dict[str, Any] = {
         },
         "cache": {
             "summary": "Inspect or refresh the local cache",
-            "mutates": "destructive",
+            "mutates": "write",
             "params": [
                 {
                     "name": "action",
@@ -587,12 +620,15 @@ def _format_human_result(data: dict) -> str:
 def _format_table(rows: list[dict]) -> str:
     if not rows:
         return "No results."
-    headers = ["Journal", "IF", "Year", "Category"]
+    headers = ["Journal", "IF", "Year", "Source", "Category"]
     body = [
         (
             r.get("name", r.get("query", "")),
             str(r.get("impact_factor", "N/A")),
             str(r.get("year", "")),
+            "OpenAlex, not a JIF"
+            if r.get("openalex_id")
+            else f"JIF, {r.get('status') or 'unknown'}",
             r.get("category") or "",
         )
         for r in rows
@@ -606,7 +642,7 @@ def _format_table(rows: list[dict]) -> str:
     lines = [sep, hdr, sep]
     for row in body:
         lines.append(
-            "|" + "|".join(f" {str(row[i]):<{widths[i]}} " for i in range(4)) + "|"
+            "|" + "|".join(f" {str(row[i]):<{widths[i]}} " for i in range(len(headers))) + "|"
         )
     lines.append(sep)
     return "\n".join(lines)
@@ -631,6 +667,8 @@ def emit(env: dict, fmt: str, command: str) -> None:
     if not env["ok"]:
         err = env["error"]
         print(f"Error [{err['code']}]: {err['message']}", file=sys.stderr)
+        if err.get("suggestions"):
+            print(f"Similar titles: {'; '.join(err['suggestions'])}", file=sys.stderr)
         return
 
     if env["ok"] == "partial":
@@ -645,8 +683,8 @@ def emit(env: dict, fmt: str, command: str) -> None:
 
     data = env["data"]
 
-    if command in ("lookup",):
-        print(_format_human_result(data))
+    if command == "lookup":
+        print(_format_table([data]) if fmt == "table" else _format_human_result(data))
         return
 
     if command == "search":
@@ -688,51 +726,49 @@ def _validate_input_file(path: str) -> dict | None:
     return None
 
 
+def _empty_query() -> dict:
+    return envelope_error("validation_error", "query has no letters or digits")
+
+
 def handle_lookup(args) -> dict:
     query = " ".join(args.query)
-    allow_web = not getattr(args, "offline", False)
-    t0 = time.time()
+    if not _normalize(query):
+        return _empty_query()
     try:
-        result = lookup_journal(query, allow_web=allow_web)
+        return envelope_ok(lookup_journal(query, allow_web=not args.offline))
     except UpstreamUnavailable as e:
-        latency = int((time.time() - t0) * 1000)
         return envelope_error(
             "upstream_unavailable",
             f"Upstream APIs failed for '{query}'; retry later or use --offline for cache-only",
             retryable=True,
             query=query,
             sources=e.sources,
-            meta={"latency_ms": latency},
         )
-    latency = int((time.time() - t0) * 1000)
-    if result is None:
+    except NotFound as e:
         return envelope_error(
             "not_found",
             f"No impact factor data found for '{query}'",
             retryable=False,
             query=query,
-            suggestions=[r["name"] for r in fuzzy_search(query)[:5]],
-            meta={"latency_ms": latency},
+            suggestions=e.suggestions,
         )
-    return envelope_ok(result, meta={"latency_ms": latency})
 
 
 def handle_search(args) -> dict:
     query = " ".join(args.query)
+    if not _normalize(query):
+        return _empty_query()
     if args.limit < 0 or args.offset < 0:
         return envelope_error(
             "validation_error", "--limit and --offset must be >= 0", retryable=False
         )
-    t0 = time.time()
-    all_results = fuzzy_search(query)
-    latency = int((time.time() - t0) * 1000)
+    all_results = search_journals(query)
     total = len(all_results)
     start = args.offset
     end = start + args.limit
     page_items = all_results[start:end]
     return envelope_ok(
         page_items,
-        meta={"latency_ms": latency},
         page={
             "offset": start,
             "limit": args.limit,
@@ -748,7 +784,10 @@ def handle_batch(args) -> dict:
     err = _validate_input_file(args.path)
     if err:
         return err
-    result = batch_lookup(args.path)
+    try:
+        result = batch_lookup(args.path, allow_web=not args.offline)
+    except UnicodeDecodeError:
+        return envelope_error("validation_error", f"not a UTF-8 text file: {args.path}")
     return envelope_partial(result["succeeded"], result["failed"])
 
 
@@ -757,7 +796,6 @@ def handle_cache(args) -> dict:
     action = args.action
 
     if action == "status":
-        CACHE_DIR.mkdir(parents=True, exist_ok=True)
         bundled_exists = BUNDLED_CSV.exists()
         cached_files = (
             [f.name for f in CACHE_DIR.iterdir() if f.suffix == ".csv"]
@@ -838,6 +876,8 @@ def _add_param(sp: argparse.ArgumentParser, param: dict) -> None:
         kwargs: dict = {"help": desc}
         if "nargs" in param:
             kwargs["nargs"] = param["nargs"]
+        elif not param.get("required", True):
+            kwargs["nargs"] = "?"
         if "choices" in param:
             kwargs["choices"] = param["choices"]
         sp.add_argument(name, **kwargs)
@@ -941,10 +981,12 @@ def main() -> int:
         emit(env, fmt, args.command)
         return EXIT_VALIDATION
 
+    t0 = time.time()
     try:
         env = handler(args)
     except Exception as e:
         env = envelope_error("runtime_error", f"unexpected error: {e}", retryable=True)
+    env["meta"]["latency_ms"] = int((time.time() - t0) * 1000)
 
     emit(env, fmt, args.command)
     return exit_code_for(env)

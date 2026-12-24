@@ -10,7 +10,7 @@
 
 [中文](README_CN.md)
 
-An agent skill for looking up journal impact factors (JCR IF). Bundled with 636 journals, 635 of them with a 2025 JIF (JCR 2026), plus an OpenAlex fallback that gives a rough citation rate for other journals.
+An agent skill for looking up journal impact factors (JCR IF). Bundled with 635 journals, 634 of them with a 2025 JIF (JCR 2026), plus an OpenAlex fallback that gives a rough citation rate for other journals.
 
 <img src="https://raw.githubusercontent.com/Agents365-ai/journal-if/main/docs/workflow.drawio.png" width="600" alt="Workflow">
 
@@ -27,16 +27,16 @@ An agent skill for looking up journal impact factors (JCR IF). Bundled with 636 
 
 ## Data Sources
 
-1. **Bundled CSV** — 636 journals, offline and instant. Each result has a `note` with its origin:
+1. **Bundled CSV** — 635 journals, offline and instant. Each result has a `note` with its origin:
 
    | Origin | Journals | Status |
    |---|---|---|
    | [JCR 2026 reload](https://journalcitationreports.zendesk.com/hc/en-gb/articles/47808147130129-2026), 2026-10-14 | 336 | Final 2025 JIF |
    | JCR 2026 pending updates, 2026-09-04 | 89 | Provisional 2025 JIF |
-   | [easyScholar](https://www.easyscholar.cc), queried 2026-12-24 | 210 | 2025 JIF; the year is inferred, because 31 of 31 control journals matched the reload value |
+   | [easyScholar](https://www.easyscholar.cc), queried 2026-12-24 | 209 | 2025 JIF; the year is inferred, because 31 of 31 control journals matched the reload value |
    | Older dataset | 1 | 2023 JIF (eLife; no current JIF found) |
 
-2. **OpenAlex API** — free fallback for all other journals. It returns OpenAlex's `2yr_mean_citedness`, which can be far below the JIF (Nature: 21.8 against 56.1). Use it as a rough signal, and never compare it with a JIF.
+2. **OpenAlex API** — free fallback for all other journals. It returns OpenAlex's `2yr_mean_citedness`, which can be far below the JIF (Nature: 21.8 against 56.1). Use it as a rough signal, and never compare it with a JIF. The title must match: a similar title is only a suggestion.
 
 Confirm a value in JCR before you cite it in a formal document.
 
@@ -78,7 +78,7 @@ Ask your agent:
 # Single journal lookup
 python3 journal_if.py lookup "Nature Medicine"
 
-# Search by title words (paginated)
+# Search titles and categories, highest IF first (paginated; 394 journals have no category)
 python3 journal_if.py search "immunology" --limit 10 --offset 0
 
 # Batch lookup (one journal per line)
@@ -94,6 +94,9 @@ python3 journal_if.py cache update                # refresh upstream CSV
 # Machine-readable CLI contract (for AI agents and automation)
 python3 journal_if.py schema
 python3 journal_if.py schema lookup
+
+# Offline regression tests
+python3 test_journal_if.py
 ```
 
 ### Agent-native output contract

@@ -1,22 +1,22 @@
 ---
 name: journal-if
-description: Use when looking up journal impact factors (JCR IF), checking a journal's impact factor by name, comparing IF across journals, or answering questions about "影响因子" / "impact factor" / "IF". Triggers on "impact factor", "journal IF", "影响因子", "JCR", "IF score", "journal rank", "which journal has higher IF", "what is the IF of". Also use when the user mentions journal prestige, publication venue quality, or manuscript submission target evaluation.
+description: Use when looking up journal impact factors (JCR IF), checking a journal's impact factor by name, comparing IF across journals, or answering questions about "影响因子" / "impact factor" / "IF". Triggers on "impact factor", "journal IF", "影响因子", "JCR", "IF score", "journal rank", "which journal has higher IF", "what is the IF of". Also use when the user mentions journal prestige, publication venue quality, or manuscript submission target evaluation. Fast offline lookup for 635 bundled journals; for other journals, quartiles or 中科院分区, prefer the easyscholar skill if it is installed.
 license: CC-BY-NC-4.0
 compatibility: Python 3.9+, standard library only. Network access is optional.
 metadata:
   author: Agents365-ai
-  version: "1.1.1"
+  version: "1.1.2"
   updated: "2026-12-24"
   homepage: https://github.com/Agents365-ai/journal-if
 ---
 
 # Journal Impact Factor Lookup
 
-Look up journal impact factors using a two-source cascade: bundled CSV cache (636 journals) → OpenAlex API (approximate 2-year IF for any journal).
+Look up journal impact factors using a two-source cascade: bundled CSV cache (635 journals) → OpenAlex API (approximate 2-year IF for any journal).
 
 **Critical rule:** Always use `journal_if.py` for lookups. Never guess impact factors — they change yearly and vary by edition.
 
-**Report the data year and `note` with every number.** 635 of the 636 bundled journals have a 2025 JIF (JCR 2026). eLife is the exception: easyScholar returned no JIF for it on 2026-12-24, so its row is still the 2023 value; do not present that as current.
+**Report the data year and `note` with every number.** 634 of the 635 bundled journals have a 2025 JIF (JCR 2026). eLife is the exception: easyScholar returned no JIF for it on 2026-12-24, so its row is still the 2023 value; do not present that as current.
 
 ## Quick Reference
 
@@ -25,7 +25,7 @@ Run the commands from the directory that contains this file, or give the full pa
 | User wants... | Tier | Command |
 | --------------- | ------ | --------- |
 | Look up IF of a journal | read | `python3 journal_if.py lookup "Nature Medicine"` |
-| Search for a journal | read | `python3 journal_if.py search "cancer immunology"` |
+| Search titles and categories, highest IF first | read | `python3 journal_if.py search "cancer immunology"` |
 | Process a list of journals | read | `python3 journal_if.py batch journals.txt` |
 | Cache-only (no network) | read | `python3 journal_if.py --offline lookup "Cell"` |
 | Inspect cache state | read | `python3 journal_if.py cache status` |
@@ -52,7 +52,7 @@ Envelope shape:
 |------|---------|
 | `0`  | success (including partial success) |
 | `1`  | runtime / upstream error |
-| `2`  | validation / bad input (missing file, bad flag) |
+| `2`  | validation / bad input (missing file, bad flag, empty query) |
 | `3`  | not found (no journal matched) |
 
 ### Error codes (inside `error.code`)
@@ -67,13 +67,13 @@ Envelope shape:
 
 ## Data Sources
 
-1. **Bundled CSV** — `data/journals_if.csv`, 636 journals, instant and offline. The `status` column gives the origin of each value, and the CLI prints it as `note`:
+1. **Bundled CSV** — `data/journals_if.csv`, 635 journals, instant and offline. The `status` column gives the origin of each value, and the CLI prints it as `note`:
 
    | `status` | Journals | Meaning |
    | --- | --- | --- |
    | `reload` | 336 | Official 2025 JIF from the JCR 2026 reload of 2026-10-14. `june_jif` holds the value first published in June. |
    | `provisional` | 89 | 2025 JIF from the "Pending Data Updates" table of 2026-09-04, not in the October reload list. Confirm in JCR before citing. |
-   | `easyscholar` | 210 | JCR JIF from the easyScholar API, queried 2026-12-24. The API gives no data year; 2025 is inferred because 31 of 31 control journals matched their `reload` value. Confirm in JCR before citing. |
+   | `easyscholar` | 209 | JCR JIF from the easyScholar API, queried 2026-12-24. The API gives no data year; 2025 is inferred because 31 of 31 control journals matched their `reload` value. Confirm in JCR before citing. |
    | `legacy` | 1 | 2023 JIF from the original dataset (eLife). |
 
 2. **OpenAlex API** — free, open, covers almost all journals. The CLI returns OpenAlex's own `2yr_mean_citedness`. It can be far below the JIF, probably because it is not limited to citable items: on 2026-12-24 it gave 21.8 for Nature (JIF 56.1) and 3.7 for Gut (JIF 24.9). Use it as a rough signal only. Never call it the JCR impact factor, and never compare it with a JIF.
@@ -106,7 +106,7 @@ Source: [JCR 2026 data updates](https://journalcitationreports.zendesk.com/hc/en
 | -------- | -------- |
 | "What's the IF of Nature?" | `lookup "Nature"` |
 | "Compare IF of Cell and Science" | Run `lookup` twice, compare results |
-| "Which immunology journals have IF > 20?" | `search "immunology"` then filter |
+| "Which immunology journals have IF > 20?" | `search "immunology" --limit 100` then filter. Say that the list is incomplete: 394 of the 635 journals have no category and match by title only |
 | "Process this list of journals" | `batch journals.txt` |
 | "Is this a high-impact journal?" | `lookup` then interpret IF in field context |
 
@@ -114,9 +114,10 @@ Source: [JCR 2026 data updates](https://journalcitationreports.zendesk.com/hc/en
 
 Run the appropriate `journal_if.py` command. The script handles:
 
-1. **Local CSV lookup** (instant, 636 journals)
+1. **Local CSV lookup** (instant, 635 journals)
 2. **OpenAlex API fallback** (automatic, rough 2-year citation rate)
-3. **Abbreviation matching** — "J Biol Chem", "NEW ENGL J MED", "JNCI". A partial title does not match; a `not_found` error lists `suggestions` when similar titles exist
+3. **Abbreviation matching** — "J Biol Chem", "NEW ENGL J MED", "JNCI", "NEJM", "PNAS". A partial title does not match, in the CSV or in OpenAlex; a `not_found` error lists `suggestions` when similar titles exist
+4. **JIF first**: if OpenAlex identifies a journal that is in the CSV, the CLI returns the CSV value
 
 ### Step 3: Present Results
 
@@ -161,6 +162,8 @@ Then run:
 python3 journal_if.py batch journals.txt
 ```
 
+Add `--offline` to use the bundled CSV only. In table output, the `Source` column separates a JIF from an OpenAlex value.
+
 ## Troubleshooting
 
 | Issue | Solution |
@@ -168,5 +171,5 @@ python3 journal_if.py batch journals.txt
 | `not_found` | Use one of the `suggestions`, or `search` for partial titles |
 | OpenAlex returns 0 or None IF | The journal may be too new (needs 2+ years of data) |
 | OpenAlex IF differs from JCR | Expected, often by a lot. Do not cite it as a JIF. |
-| `cache update` fails | Check the network; the bundled CSV is unaffected |
+| `cache update` fails | Check the network; the bundled CSV is unaffected. Downloads go to `cache/`, or to `JOURNALIF_CACHE_DIR` if it is set |
 | Wrong journal matched | Compare `name` with `query` in the result; use the full title |

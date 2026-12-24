@@ -10,7 +10,7 @@
 
 [English](README.md)
 
-一个用于查询期刊影响因子（JCR IF）的通用 Agent 技能。内置 636 本期刊，其中 635 本为 2025 年影响因子（JCR 2026）；其他期刊由 OpenAlex 给出粗略的引用率。
+一个用于查询期刊影响因子（JCR IF）的通用 Agent 技能。内置 635 本期刊，其中 634 本为 2025 年影响因子（JCR 2026）；其他期刊由 OpenAlex 给出粗略的引用率。
 
 <img src="https://raw.githubusercontent.com/Agents365-ai/journal-if/main/docs/workflow_CN.drawio.png" width="600" alt="工作流程">
 
@@ -27,16 +27,16 @@
 
 ## 数据来源
 
-1. **内置 CSV** — 636 本期刊，离线即时查询。每条结果的 `note` 注明来源：
+1. **内置 CSV** — 635 本期刊，离线即时查询。每条结果的 `note` 注明来源：
 
    | 来源 | 期刊数 | 状态 |
    |---|---|---|
    | [JCR 2026 reload](https://journalcitationreports.zendesk.com/hc/en-gb/articles/47808147130129-2026)，2026-10-14 | 336 | 2025 年影响因子正式值 |
    | JCR 2026 待更新列表，2026-09-04 | 89 | 2025 年影响因子暂定值 |
-   | [easyScholar](https://www.easyscholar.cc)，2026-12-24 查询 | 210 | 2025 年影响因子；年份为推断，依据是 31 本对照期刊全部与 reload 值一致 |
+   | [easyScholar](https://www.easyscholar.cc)，2026-12-24 查询 | 209 | 2025 年影响因子；年份为推断，依据是 31 本对照期刊全部与 reload 值一致 |
    | 旧数据集 | 1 | 2023 年影响因子（eLife，未查到当前值） |
 
-2. **OpenAlex API** — 其他期刊的免费回退。返回 OpenAlex 的 `2yr_mean_citedness`，可能远低于影响因子（Nature：21.8，影响因子为 56.1）。只能粗略参考，不要与影响因子直接比较。
+2. **OpenAlex API** — 其他期刊的免费回退。返回 OpenAlex 的 `2yr_mean_citedness`，可能远低于影响因子（Nature：21.8，影响因子为 56.1）。只能粗略参考，不要与影响因子直接比较。刊名必须匹配，相似刊名只作为建议列出。
 
 正式引用前请在 JCR 中确认。
 
@@ -77,7 +77,7 @@ python3 journal_if.py schema              # 完整机器可读的 CLI 契约
 # 单本期刊查询
 python3 journal_if.py lookup "Nature Medicine"
 
-# 按刊名单词搜索（支持分页）
+# 按刊名和学科搜索，影响因子从高到低（支持分页；394 本期刊没有学科信息）
 python3 journal_if.py search "immunology" --limit 10 --offset 0
 
 # 批量查询（每行一个期刊名）
@@ -93,6 +93,9 @@ python3 journal_if.py cache update                # 刷新上游 CSV
 # 机器可读的命令契约（供 AI 智能体或自动化工具使用）
 python3 journal_if.py schema
 python3 journal_if.py schema lookup
+
+# 离线回归测试
+python3 test_journal_if.py
 ```
 
 ### Agent-native 输出契约
