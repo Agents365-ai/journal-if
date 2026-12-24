@@ -1,163 +1,31 @@
-<mxfile host="Electron">
-  <diagram id="8B79pT3NbjhpVJFrOG9l" name="pageWithNumber">
-    <mxGraphModel dx="-442" dy="-348" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <UserObject label="User asks:&#xa;What is the IF of Journal X?" mermaidId="n:A" mermaidBaseStyle="html=1;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="User asks:&#xa;What is the IF of Journal X?" id="2">
-          <mxCell parent="1" style="html=1;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="81" width="211" x="125" y="8" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Agent invokes:&#xa;python3 journal_if.py lookup" mermaidId="n:B" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Agent invokes:&#xa;python3 journal_if.py lookup" id="3">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="268" x="97" y="139" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Found in local&#xa;CSV cache?" mermaidId="n:C" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Found in local&#xa;CSV cache?" id="4">
-          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="178" width="178" x="142" y="262" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Return result&#xa;(source: local cache)" mermaidId="n:D" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#4a90d9;strokeColor=#2c5f8a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Return result&#xa;(source: local cache)" id="5">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#4a90d9;strokeColor=#2c5f8a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="210" x="8" y="552" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Fuzzy match&#xa;in cache?" mermaidId="n:E" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Fuzzy match&#xa;in cache?" id="6">
-          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="160" width="160" x="268" y="509" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Return result&#xa;(source: local cache (fuzzy))" mermaidId="n:F" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#4a90d9;strokeColor=#2c5f8a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Return result&#xa;(source: local cache (fuzzy))" id="7">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#4a90d9;strokeColor=#2c5f8a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="264" x="68" y="738" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Query OpenAlex API&#xa;(approximate 2-year IF)" mermaidId="n:G" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8913a;strokeColor=#a8621a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Query OpenAlex API&#xa;(approximate 2-year IF)" id="8">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8913a;strokeColor=#a8621a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="230" x="382" y="738" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="OpenAlex&#xa;succeeds?" mermaidId="n:H" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="OpenAlex&#xa;succeeds?" id="9">
-          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="128" width="128" x="433" y="861" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Return result&#xa;(source: OpenAlex)" mermaidId="n:I" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8913a;strokeColor=#a8621a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Return result&#xa;(source: OpenAlex)" id="10">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#e8913a;strokeColor=#a8621a;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="197" x="293" y="1082" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Transient&#xa;failure?" mermaidId="n:J" mermaidBaseStyle="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Transient&#xa;failure?" id="11">
-          <mxCell parent="1" style="rhombus;html=1;strokeWidth=1;whiteSpace=wrap;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="122" width="122" x="540" y="1058" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Raise UpstreamUnavailable&#xa;(retryable)" mermaidId="n:K" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Raise UpstreamUnavailable&#xa;(retryable)" id="12">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="255" x="339" y="1248" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Return not_found&#xa;(definitive miss)" mermaidId="n:L" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Return not_found&#xa;(definitive miss)" id="13">
-          <mxCell parent="1" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#fff;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="185" x="644" y="1248" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="" mermaidId="e:A-&gt;B#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="14">
-          <mxCell edge="1" parent="1" source="2" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="3">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="" mermaidId="e:B-&gt;C#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="15">
-          <mxCell edge="1" parent="1" source="3" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Yes ✓" mermaidId="e:C-&gt;D#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.02;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="Yes ✓" id="16">
-          <mxCell edge="1" parent="1" source="4" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.02;exitY=1;entryX=0.5;entryY=0;" target="5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="113" y="474" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="No" mermaidId="e:C-&gt;E#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.97;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="No" id="17">
-          <mxCell edge="1" parent="1" source="4" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0.97;exitY=1;entryX=0.5;entryY=0;" target="6">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="348" y="474" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Yes ✓" mermaidId="e:E-&gt;F#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0;exitY=0.88;entryX=0.5;entryY=0;" mermaidBaseValue="Yes ✓" id="18">
-          <mxCell edge="1" parent="1" source="6" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0;exitY=0.88;entryX=0.5;entryY=0;" target="7">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="200" y="703" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="No" mermaidId="e:E-&gt;G#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.88;entryX=0.5;entryY=0;" mermaidBaseValue="No" id="19">
-          <mxCell edge="1" parent="1" source="6" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.88;entryX=0.5;entryY=0;" target="8">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="497" y="703" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="" mermaidId="e:G-&gt;H#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="20">
-          <mxCell edge="1" parent="1" source="8" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="9">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Yes ✓" mermaidId="e:H-&gt;I#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0;exitY=0.97;entryX=0.5;entryY=0;" mermaidBaseValue="Yes ✓" id="21">
-          <mxCell edge="1" parent="1" source="9" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0;exitY=0.97;entryX=0.5;entryY=0;" target="10">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="392" y="1023" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="No" mermaidId="e:H-&gt;J#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.97;entryX=0.5;entryY=0;" mermaidBaseValue="No" id="22">
-          <mxCell edge="1" parent="1" source="9" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.97;entryX=0.5;entryY=0;" target="11">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="601" y="1023" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="Yes" mermaidId="e:J-&gt;K#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0;exitY=0.84;entryX=0.5;entryY=0;" mermaidBaseValue="Yes" id="23">
-          <mxCell edge="1" parent="1" source="11" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=0;exitY=0.84;entryX=0.5;entryY=0;" target="12">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="466" y="1214" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="No (definitive miss)" mermaidId="e:J-&gt;L#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.84;entryX=0.5;entryY=0;" mermaidBaseValue="No (definitive miss)" id="24">
-          <mxCell edge="1" parent="1" source="11" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);html=1;fontSize=16;labelBackgroundColor=light-dark(#E8E8E88D,#2a2a2a8D);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.84;entryX=0.5;entryY=0;" target="13">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points">
-                <mxPoint x="736" y="1214" />
-              </Array>
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
+<mxfile host="Electron"><diagram id="workflow" name="workflow"><mxGraphModel grid="0" page="0" math="0" shadow="0"><root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="a" value="User asks:&lt;br&gt;What is the IF of Journal X?" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;" vertex="1" parent="1"><mxGeometry x="15" y="10" width="270" height="81" as="geometry"/></mxCell>
+<mxCell id="b" value="Agent invokes:&lt;br&gt;python3 journal_if.py lookup" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;" vertex="1" parent="1"><mxGeometry x="15" y="135" width="270" height="73" as="geometry"/></mxCell>
+<mxCell id="a-b" value="" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="a" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="c" value="Title, alias or&lt;br&gt;abbreviation in&lt;br&gt;local CSV?" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;rhombus;" vertex="1" parent="1"><mxGeometry x="25" y="252" width="250" height="140" as="geometry"/></mxCell>
+<mxCell id="b-c" value="" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="b" target="c"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="c1" value="Return JIF&lt;br&gt;(source: local cache)" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#4a90d9;strokeColor=#2c5f8a;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="360" y="285.5" width="300" height="73" as="geometry"/></mxCell>
+<mxCell id="c-c1" value="Yes" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c" target="c1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="d" value="--offline set?" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;rhombus;" vertex="1" parent="1"><mxGeometry x="25" y="446" width="250" height="140" as="geometry"/></mxCell>
+<mxCell id="c-d" value="No" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c" target="d"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="d1" value="Return not_found&lt;br&gt;with similar titles" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="360" y="479.5" width="300" height="73" as="geometry"/></mxCell>
+<mxCell id="d-d1" value="Yes" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="d" target="d1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e" value="Query OpenAlex API" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#e8913a;strokeColor=#a8621a;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="15" y="640" width="270" height="73" as="geometry"/></mxCell>
+<mxCell id="d-e" value="No" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="d" target="e"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="f" value="API responds?" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;rhombus;" vertex="1" parent="1"><mxGeometry x="25" y="757" width="250" height="140" as="geometry"/></mxCell>
+<mxCell id="e-f" value="" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="e" target="f"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="f1" value="Return upstream_unavailable&lt;br&gt;(retryable)" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="360" y="790.5" width="300" height="73" as="geometry"/></mxCell>
+<mxCell id="f-f1" value="No" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="f" target="f1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="g" value="Title, other title&lt;br&gt;or abbreviation&lt;br&gt;matches?" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;rhombus;" vertex="1" parent="1"><mxGeometry x="25" y="951" width="250" height="140" as="geometry"/></mxCell>
+<mxCell id="f-g" value="Yes" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="f" target="g"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="g1" value="Return not_found&lt;br&gt;with similar titles" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#d94a4a;strokeColor=#8a2c2c;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="360" y="984.5" width="300" height="73" as="geometry"/></mxCell>
+<mxCell id="g-g1" value="No" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="g" target="g1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="h" value="Journal in&lt;br&gt;local CSV?" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#ECECFF;strokeColor=#9370DB;fontColor=#333333;rhombus;" vertex="1" parent="1"><mxGeometry x="25" y="1145" width="250" height="140" as="geometry"/></mxCell>
+<mxCell id="g-h" value="Yes" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="g" target="h"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="h1" value="Return JIF from local CSV&lt;br&gt;(matched through OpenAlex)" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#4a90d9;strokeColor=#2c5f8a;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="360" y="1178.5" width="300" height="73" as="geometry"/></mxCell>
+<mxCell id="h-h1" value="Yes" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="h" target="h1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="i" value="Return OpenAlex 2-year rate&lt;br&gt;(approximate, not a JIF)" style="html=1;whiteSpace=wrap;strokeWidth=1;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;fillColor=#e8913a;strokeColor=#a8621a;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="15" y="1339" width="270" height="73" as="geometry"/></mxCell>
+<mxCell id="h-i" value="No" style="html=1;endArrow=block;endSize=7;strokeColor=#333333;fontColor=#333333;labelBackgroundColor=#E8E8E8;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="h" target="i"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
